@@ -1,40 +1,54 @@
 # Hướng dẫn dựng TikTok @thunganday1
 
-Đọc README này trên nhánh mặc định trước mỗi video, kể cả khi chỉ lập plan. Sau đó mở [Family Motion — thiết kế kênh trên Canva](https://www.canva.com/d/VHuPNfLol9yOuHq) (design ID `DAHcLcqK6zk`). Đọc nội dung bản đang lưu, gồm các trang về người xem, storytelling, hook, payoff, CTA, typography, nền, màu, caption, motion, VFX, SFX, voice và QA; đọc playbook phù hợp với footage. Ghi commit GitHub và thời điểm cập nhật Canva vào ghi chú dựng. Khi tiếp tục job, kiểm tra thay đổi trước khi dùng lại plan.
+Trước mỗi video, đọc README này trên nhánh mặc định và mở **Family Motion V4 — Lean Creative Playbook** trên Canva: [Mở thiết kế](https://www.canva.com/d/oQPee9UMebrAQOD) (design ID `DAHcNZKJ4X4`). Đọc bản đang lưu, nhất là trang phù hợp với footage. Ghi commit GitHub và thời điểm cập nhật Canva vào ghi chú job. Khi tiếp tục job cũ, kiểm tra thay đổi của cả hai nguồn trước khi dùng lại plan.
 
-## Hai nguồn, hai trách nhiệm
+## Hai nguồn, một quy trình
 
-- **GitHub** quản lý cách làm việc với footage, viết kịch bản, tạo voice, dựng và kiểm tra file. Sửa quy trình tại đây.
-- **Canva** quyết định concept của kênh: người xem, giọng kể, cảm giác mở và kết video, ngôn ngữ hình ảnh và âm thanh. Lấy font, màu chữ/nền, safe zone, component, timing và tiêu chuẩn release trực tiếp từ thiết kế hiện hành. Mọi video của kênh đều dùng chung nguồn này.
-- Bảo vệ trẻ và giữ đúng sự thật của footage trước hết. Áp dụng brief mới nhất cho video cụ thể. Khi hai tài liệu đề cập cùng chủ đề, dùng Canva để quyết định cách thể hiện và GitHub để quyết định cách triển khai. Nếu một nguồn chưa đọc được, thử đường dẫn hoặc ID tương ứng, báo chính xác phần bị chặn và dừng trước khi chốt plan hay render.
+- **GitHub** quy định cách xử lý footage, transcript, script, voice, dựng, render và QA.
+- **Canva** quy định khán giả, concept, giọng kể, hook/payoff/CTA, visual identity, typography, palette, caption, motion, VFX/SFX và release gate. Lấy token và nguyên tắc từ thiết kế hiện hành, không tự tạo thêm một design system song song.
+- Brief mới nhất của video quyết định nội dung cụ thể. Footage là sự thật gốc: không bịa lời, hành động, cảm xúc, công dụng, chronology hoặc quan hệ nhân-quả. Bảo vệ riêng tư và phẩm giá trẻ.
+- Nếu một nguồn không đọc được, thử lại bằng link/ID; báo chính xác nguồn bị chặn và dừng trước khi chốt plan hoặc render.
 
-## 1. Nghe và xem trước khi viết
+## 1. Inspect — nghe và xem trước khi viết
 
-Tự lấy tiếng từ từng source, nghe hoặc transcribe tiếng Việt kèm timecode và kiểm tra lại tên riêng, câu khó nghe. Xem diễn biến hình ở cùng mốc. Phân biệt lời mẹ, tiếng bé, tiếng đồ vật và nhạc. Với clip ít lời, dùng hành động và âm thanh thật làm bằng chứng. Ghi lại câu nói hoặc hành động đáng giữ nhất, điều thay đổi và chi tiết hình trả lời được câu mở đầu.
+Tự trích và nghe audio từng source; transcribe tiếng Việt có timecode, kiểm tra lại câu khó nghe/tên riêng. Xem hình tại cùng mốc. Tách lời mẹ, tiếng bé, ambience, nhạc. Ghi moment log: hành động, reaction, chi tiết, câu nói đáng giữ, bằng chứng hình và rủi ro. Không tự diễn giải nội tâm trẻ.
 
-## 2. Chốt câu chuyện từ footage
+## 2. Story — một video, một trục
 
-Viết một câu mô tả điều người xem sẽ hiểu sau khi xem. Chọn một trục: khoảnh khắc gia đình, trải nghiệm dùng đồ, hướng dẫn, thời trang hoặc vlog. Lập timeline ngắn có mốc bản dựng, file + in/out gốc, hành động nhìn thấy, lời/caption và lý do cắt. Với số liệu ngoài footage, ghi nguồn trong brief được duyệt. Phân biệt lời người bán và trải nghiệm của mẹ.
+Viết một câu về điều người xem sẽ hiểu/nhận được. Chọn format theo footage: moment-led, explain-led, review, tutorial hoặc vlog. Dùng spine linh hoạt: **Hook → Context → Action/Proof → Payoff → CTA (nếu hợp)**. Mỗi beat phải thêm thông tin, góc nhìn hoặc cảm xúc. Thiếu lõi thì rút ngắn hoặc hỏi thêm source, không padding.
 
-- Giữ nguyên các câu có ý, đại từ, sắc thái và mức độ chắc chắn. Cắt vấp, ngập ngừng và ý trùng khi bỏ đi vẫn giữ nghĩa. Chỉ sửa câu khó hiểu hoặc thêm cầu nối khi thật sự cần. Đánh dấu từng câu KEEP / TRIM / REPAIR / NEW VO và bằng chứng tương ứng.
-- Intro dùng câu hoặc khoảnh khắc có thật, mở ngay trên cảnh chứa bằng chứng. Nếu hỏi một câu, ghi rõ shot nào trả lời. Thân bài phải tiến triển; thu ngắn khi hết thông tin. Outro kết ở payoff, có thể kèm một câu hỏi hoặc lời mời tự nhiên theo brief và Canva. Kết một lần.
-- Ví dụ: với clip hai kiểu cổ áo, dùng động tác kéo khóa và hai trạng thái nhìn thấy để trả lời câu hỏi mở. Với review phụ kiện xe, nếu lời nói về bất tiện khi lên xuống thì tìm cảnh tương ứng; nếu chỉ có lời mẹ, giữ dưới dạng nhận xét cá nhân. Không tự chuyển chủ đề sang tư vấn mua hàng.
-- Khi user yêu cầu plan, trình timeline để duyệt. Khi đã được yêu cầu dựng, tự kiểm tra kịch bản và bản cắt thô rồi tiếp tục trong phạm vi đã duyệt.
+Hook phải có bằng chứng hình/tiếng và được phần thân trả lời. Không dùng câu hỏi giật gân nếu video không trả lời được. Chọn payoff đúng intent của creator; CTA lịch sự, tự nhiên, không ép tương tác.
 
-## 3. Voice và âm thanh
+## 3. Script — can thiệp tối thiểu
 
-Tạo **hai đoạn VO tiếng Việt** cho intro và outro bằng ElevenLabs, giọng **Mẹ Mít Dứa**, voice ID `5OgQc7THj9iM54NFMnR7`, model Eleven v4 theo cấu hình của chủ kênh. Đây là hai vị trí NEW VO đã được chủ kênh cho phép. Tạo riêng từng đoạn theo lời đã khóa; đặt nhịp theo cảnh và giọng Thu Ngân. Giữ thoại gốc và tiếng hiện trường làm trục phần thân. Chỉ tạo thêm VO phần thân cho đoạn cụ thể đã được duyệt.
+Mỗi câu final phải truy được về transcript/timecode hoặc brief đã duyệt. Đánh dấu:
+- **KEEP:** câu có ý, đúng giọng, đúng sắc thái.
+- **TRIM:** vấp, filler, dead air, ý lặp; bỏ nhưng không đổi nghĩa.
+- **REPAIR:** chỉ sửa câu cụt/khó hiểu, giữ đại từ, chủ-vị và mức độ chắc chắn.
+- **NEW VO:** chỉ thêm khi thiếu cầu nối hoặc cần làm rõ fact đã xác minh; đánh dấu riêng, không giả lời gốc.
 
-Kiểm tra đúng voice và model thực sự được dịch vụ cung cấp; nghe thử tiếng Việt, tên riêng, ngữ điệu và âm nối với thoại gốc. Nếu model hoặc giọng chưa dùng được, giữ nhịp bằng tiếng gốc trong preview và báo phần VO còn thiếu; chỉ giao final khi đã có đúng VO hoặc user duyệt phương án khác. Mix nhạc, room tone và SFX theo Canva. Đặt cue ở đúng hành động hoặc điểm lộ thông tin.
+Không đảo chronology/nhân-quả hoặc biến lời người bán thành trải nghiệm đã kiểm chứng. Khóa script và source map trước picture edit. Khi user yêu cầu plan, đưa timeline có file + in/out + hình + thoại/caption + mục đích để duyệt.
 
-## 4. Dựng hình và motion
+## 4. Voice & audio
 
-Dựng rough cut chỉ với hình và lời; kiểm tra hook, tiến triển và payoff trước khi phủ graphics. Dùng Remotion + React để dựng composition thật. Dùng FFmpeg/FFprobe để kiểm nguồn, xử lý media, mix/encode và kiểm file xuất. Đọc đúng font và component trên Canva, nạp font thực vào renderer, kiểm dấu tiếng Việt. Chọn một trọng tâm thị giác mỗi beat. Caption theo cụm lời; callout chỉ đúng vật; split-screen chỉ khi hai khung giúp so sánh. Tránh lặp cùng một câu trên tiêu đề, card và phụ đề.
+Giữ thoại gốc và tiếng hiện trường làm trục phần thân. Intro/outro dùng ElevenLabs v4, voice **Mẹ Mít Dứa**, ID `5OgQc7THj9iM54NFMnR7`, tiếng Việt. Tạo riêng hai đoạn từ lời đã khóa; nghe thử phát âm, tên riêng, ngữ điệu và điểm nối. Chỉ tạo thêm VO thân bài cho đoạn cụ thể đã duyệt.
 
-Với animation theo shot, lấy frame cục bộ bên trong Sequence hoặc trừ frame bắt đầu. Đối chiếu frame đầu–giữa–cuối trên MP4 để thấy chuyển động diễn ra đúng lúc. Bảo toàn tiếng thật, tránh cắt reaction làm sai nghĩa. Bảo vệ riêng tư và phẩm giá của trẻ.
+Nếu không truy cập được đúng voice/model hoặc tiếng Việt lỗi, báo rõ; không thay bằng giọng khác và không tuyên bố đã tạo thành công. Giữ preview bằng tiếng gốc nếu phù hợp. Mix theo Canva: ưu tiên Voice → Reality → Music → SFX; cue đúng hành động/nhịp tiết lộ, tránh chồng hiệu ứng.
 
-## 5. Kiểm tra trước khi giao
+## 5. Picture edit & design
 
-Xem và nghe toàn bộ bản xuất. Kiểm tra bằng chứng của từng line, câu trả lời cho hook, độ tự nhiên của hai VO, caption/sync, độ rõ của lời, safe zone và điểm kết. So từng hiệu ứng quan trọng trong plan với timestamp trên MP4. Áp dụng release gate hiện hành của Canva. Thiếu voice bắt buộc, claim chưa có nguồn, hình gây hiểu sai, motion hỏng hoặc lỗi audio nghiêm trọng: sửa và render lại, hoặc giao preview ghi rõ phần còn thiếu. Ghi đúng những gì đã kiểm và giới hạn còn lại.
+Dựng rough cut chỉ với hình/tiếng trước; kiểm tra story và payoff rồi mới thêm design. Dùng **Remotion + React** cho composition, timeline, caption, motion, VFX, split-screen/PIP. Dùng **FFmpeg/FFprobe** để inspect, extract/proxy/transcode, mix/encode và xác minh output. Không ghi đè source.
 
-Repo này chỉ lưu hướng dẫn. Giữ footage gia đình, âm thanh riêng tư, khóa dịch vụ và dữ liệu từng job ngoài repo.
+Lấy font, màu, safe zone, component và motion token từ Canva V4. Nạp font thật vào renderer, kiểm dấu tiếng Việt. Caption theo cụm lời; mỗi beat chỉ nhấn một cụm chính. Callout phải chỉ đúng vật. B-roll phải cùng sự kiện hoặc ghi rõ là minh họa. Chỉ dùng VFX khi giúp thấy rõ chi tiết, so sánh hoặc quan hệ hành động. Hard cut mặc định; không animate mọi từ, không thêm SFX/meme chỉ để lấp chỗ trống.
+
+## 6. Render & release
+
+Render MP4 thực từ Remotion; dùng FFmpeg cho audio/encode khi cần. Xem và nghe toàn bộ output. Đối chiếu từng hook/claim với source, kiểm chronology, payoff, voice, caption/sync, safe zone, skin/WB, crop/mask, motion đầu-giữa-cuối, clipping và frame lỗi. Áp dụng release gate của Canva V4: **hard HOLD luôn thắng điểm số**. Claim không nguồn, sai sự thật, rủi ro riêng tư/trẻ em hoặc lỗi audio/visual nghiêm trọng phải sửa trước khi giao.
+
+Ghi rõ file final, thông số export, QA và giới hạn còn lại. Nếu chỉ là preview, ghi rõ phần chưa hoàn thiện; không gọi preview là final.
+
+## 7. Handoff & versioning
+
+Handoff gồm transcript + moment/source map + script decisions + Remotion project + preview/final MP4 + QA report. Feedback theo timestamp; script lock → preview → revise → final. Chưa duyệt thì chưa phát hành. Đặt tên `YYMMDD_slug_v01`; giữ source nguyên bản.
+
+Repo chỉ lưu instruction. Không commit footage gia đình, audio riêng tư, API keys hoặc dữ liệu từng job.
