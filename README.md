@@ -25,16 +25,47 @@ Mỗi beat chỉ chọn kỹ thuật giúp người xem hiểu rõ hơn, chú ý
 - **Motion:** punch-in để nhấn chi tiết; pan/tilt khi cần dẫn mắt; freeze-frame cho khoảnh khắc; speed ramp cho hành động có chuyển động rõ và đủ FPS. Dùng keyframe + easing mượt, không zoom/lắc ngẫu nhiên.
 - **VFX:** masking/roto để reveal hoặc tách lớp; motion/object tracking để gắn callout vào vật thể; split-screen/PIP để so sánh hai cảnh thật; overlay/arrow chỉ khi giúp chỉ đúng đối tượng.
 - **Caption:** karaoke word-level là mặc định cho thoại/VO; kinetic emphasis/word highlight cho từ khóa; callout/lower-third chỉ cho thông tin phụ cần thiết.
-- **SFX:** whoosh cho chuyển động; impact/hit cho hook hoặc reveal; pop/click cho thao tác nhỏ; riser cho buildup; foley chỉ khi khớp hành động thật. Không chồng nhiều hit.
+- **SFX:** chọn theo event map ở mục 4 (core editor / UI / emotion / meme); timing khớp frame, gắn với visual cụ thể, tối đa 1 sound chính + 1 lớp phụ. Không chồng hit hoặc dùng meme ngẫu nhiên.
 - **Color:** color correction (white balance/exposure/shot match) trước color grading; ưu tiên sáng, tự nhiên, da và màu sản phẩm trung thực.
 Không ép mọi kỹ thuật vào mọi cảnh. Baseline mỗi video: một hook treatment; rà action beat để chọn accent; thêm payoff accent nếu footage hỗ trợ. Không bỏ effect đã duyệt trong plan chỉ vì khó: nếu không khả thi, thay bằng cách đơn giản tương đương và ghi rõ trong QA.
 
 ## 4. Voice và sound design
-Giữ thoại gốc và tiếng hiện trường có giá trị. Mix hierarchy: **Voice → Reality → SFX → Music**. Không để nhạc/SFX che tiếng mẹ, tiếng bé hoặc âm thanh chứng minh hành động.
-- Music duck 6–10 dB khi có thoại; thường thấp hơn voice 12–18 dB.
-- Impact/whoosh/pop có thể nổi khoảng 4–8 dB so với music bed tại cue; chừa khoảng trống để hit rõ, không gây chói/clipping.
-- Target tham khảo −16 đến −14 LUFS-I, true peak ≤ −1 dBTP. Nghe lại bằng loa điện thoại và headphone; ưu tiên dễ nghe, không mệt tai.
-ElevenLabs phải đúng model v4, voice ID nêu trên và tiếng Việt. Nghe kiểm phát âm, ngữ điệu, nối câu. Nếu không truy cập đúng voice hoặc kết quả sai ngôn ngữ, báo rõ; không thay giọng và không giả vờ thành công.
+
+Mix hierarchy: **Voice → Reality (tiếng mẹ/bé và foley thật) → SFX → Music**. Giữ thoại gốc và tiếng hiện trường có giá trị; không để nhạc/SFX che tiếng bé, tiếng mẹ hoặc âm thanh chứng minh hành động.
+
+### SFX selection — chọn đúng sound, không chọn đại
+Mặc định ưu tiên sound ngắn, rõ transient, có thân âm và tail gọn; nghe thử trong ngữ cảnh video trước khi dùng. Nếu SFX bị chìm, trước tiên thay asset yếu/không đúng loại hoặc hạ nhạc cục bộ — không chỉ tăng volume toàn track.
+
+- **Core editor sounds (ưu tiên):** whoosh/swoosh, short impact/hit, pop/editing pop/bubble pop, riser, sparkle/chime, page turn, tape rip, pen writing, camera shutter.
+- **UI / action:** mouse click, keyboard typing, notification ding, iMessage send, correct-answer ding, wrong-answer buzzer, cash register, Apple Pay.
+- **Emotion / ambience:** clock ticking, heartbeat, rain ambience, glass clink; chỉ dùng khi câu chuyện thực sự cần mood đó.
+- **Comedy / meme:** Vine Boom, Bruh, Boo-womp, Dun Dun Duuun, Ba Dum Tss/Rimshot, Crickets, Sad Violin, Sheesh, Anime Wow, A Few Moments Later. Dùng tiết chế, không biến video mẹ-bé thành meme compilation.
+- **Hạn chế/không dùng mặc định:** fart, air horn, metal pipe, GTA Wasted, Roblox Oof, FBI Open Up, Emotional Damage và meme có sắc thái chế giễu. Tuyệt đối không dùng meme để chọc cười từ lúc bé khóc, đau, sợ, gặp nguy hiểm hoặc mất riêng tư.
+
+### Event → sound → visual cue
+- Text / keyword / sticker bật lên: **Pop/Bubble Pop** đúng frame xuất hiện; thêm whoosh nhỏ nếu có chuyển động.
+- Camera, vật thể hoặc text lướt/chuyển cảnh: **Whoosh/Swoosh** theo hướng chuyển động.
+- Reveal món ăn, sản phẩm, kết quả: **Riser → short Impact**, sparkle chỉ là điểm xuyết sau reveal.
+- Freeze-frame / ảnh chụp: **Camera Shutter** đúng frame freeze.
+- Punchline: **Rimshot** sau câu 1–3 frame; Bruh/Boo-womp/Crickets chỉ khi reaction thật sự phù hợp.
+- Checklist / công thức / note: **Pen Writing, Page Turn, Typing** theo từng cụm nội dung.
+- Countdown / chờ kết quả: **Clock Ticking / Heartbeat / Dun Dun**; chỉ tạo suspense nếu footage có tình huống chờ thật.
+- Giá / đơn hàng / thanh toán: **Cash Register / Apple Pay / Ding** đúng lúc thông tin hoặc thao tác xuất hiện.
+
+### Timing, layering và mix
+- Whoosh: bắt đầu trước chuyển động 2–4 frame; pop/click: đúng frame visual xuất hiện; impact: đúng frame chạm/reveal; riser: build khoảng 0.3–1.0s trước reveal tùy nhịp; rimshot: sau punchline 1–3 frame.
+- Một event thường chỉ cần **1 SFX chính + tối đa 1 lớp phụ**. Không xếp nhiều boom/hit liên tiếp; không lặp cùng một meme sound quá thường xuyên.
+- SFX phải gắn với visual/action cụ thể. Pop đi với graphic pop; whoosh đi với chuyển động; shutter đi với freeze; riser đi với buildup. Không có lý do hình/tiếng thì bỏ.
+- Voice luôn rõ nhất. Music thấp hơn voice 12–18 dB và duck 6–10 dB khi có thoại. SFX accent có thể nổi khoảng 4–8 dB trên music bed tại cue, nhưng không được vượt/che câu nói hoặc tiếng thật quan trọng. Chừa micro-pause hoặc hạ nhạc cục bộ để hit nghe rõ.
+- Target mix tham khảo −16 đến −14 LUFS-I, true peak ≤ −1 dBTP. Kiểm tra trên loa điện thoại và headphone; không clipping, không gây giật mình bằng âm lượng đột ngột.
+
+### Nguồn và tạo SFX
+- Ưu tiên thư viện SFX có license rõ ràng hoặc âm thanh tự tạo. Không rip meme/audio từ video người khác; sound viral không đồng nghĩa với sound miễn phí bản quyền. Ghi nguồn/license cho asset tải ngoài.
+- Khi dùng ElevenLabs, chọn **Sound Effects v3**; tạo từng one-shot riêng, mô tả sound type + chất âm + attack/tail + thời lượng, yêu cầu isolated/dry/no music/no voice. Tạo vài biến thể, nghe và chọn bản có transient rõ, không rè/chói, tail gọn. Dùng riser/ambience dài hơn khi cần; không generate một prompt dài chứa nhiều hiệu ứng rồi dùng nguyên khối.
+- Prompt mẫu: `Clean short editor pop, bright sharp transient, tight 250ms tail, dry isolated sound, no music, no voice.`
+- Với nội dung quảng bá/TikTok Shop, dùng nhạc từ TikTok Commercial Music Library hoặc nguồn đã được cấp quyền; kiểm tra license SFX riêng, không mặc định nhạc được cấp quyền đồng nghĩa SFX cũng được cấp quyền.
+
+Voice: thân video ưu tiên thoại gốc. Intro/outro dùng ElevenLabs v4, voice Mẹ Mít Dứa, ID 5OgQc7THj9iM54NFMnR7, tiếng Việt. Nghe kiểm phát âm, ngữ điệu, nối câu. Nếu không truy cập đúng voice hoặc kết quả sai ngôn ngữ, báo rõ; không thay giọng và không giả vờ thành công.
 
 ## 5. Remotion, caption và màu
 **Remotion + React là nơi dựng picture edit:** timeline, composition, caption, keyframe, mask, tracking, split-screen/PIP và motion graphics. FFmpeg/FFprobe dùng để inspect, extract audio, proxy/transcode, sync, mix, encode và xác minh. Không ghi đè source.
