@@ -5,12 +5,12 @@ const palette={cream:'#fff9f4',navy:'#263247',coral:'#ff718a',mint:'#a8e6cf'};
 const clamp={extrapolateLeft:'clamp',extrapolateRight:'clamp'};
 function Caption({words=[],keyword=false,offset=0}){
  const f=useCurrentFrame(),{fps}=useVideoConfig(), ms=(f+offset)*1000/fps;
- const ix=words.findIndex(w=>ms>=w.start_ms&&ms<w.end_ms);
+ const ix=words.findIndex((w,i)=>ms>=w.start_ms&&ms<(words[i+1]?.start_ms??w.end_ms+120));
  if(ix<0)return null;
  const group=words.slice(Math.floor(ix/4)*4,Math.floor(ix/4)*4+4);
- return <div style={{position:'absolute',bottom:310,left:96,right:96,textAlign:'center',fontFamily:'Nunito Sans, sans-serif',fontSize:62,fontWeight:700,color:palette.navy,lineHeight:1.3}}>
- <span style={{background:palette.cream,borderRadius:26,padding:'12px 24px',boxDecorationBreak:'clone'}}>
- {group.map((w,i)=><span key={i} style={{display:'inline-block',background:w===words[ix]?palette.coral:'transparent',borderRadius:10,padding:'0 6px',transform:keyword&&w===words[ix]?'scale(1.06)':'none'}}>{w.text} </span>)}
+ return <div style={{position:'absolute',bottom:310,left:96,right:96,textAlign:'center',fontFamily:'Nunito Sans, sans-serif',fontSize:62,fontWeight:700,color:'#fff',textShadow:'0 2px 4px #000b, 0 4px 14px #0009',lineHeight:1.3}}>
+ <span>
+ {group.map((w,i)=><span key={i} style={{display:'inline-block',color:w===words[ix]?'#ffe29a':'#fff',borderRadius:10,padding:'0 6px',transform:keyword&&w===words[ix]?'scale(1.06)':'none'}}>{w.text} </span>)}
  </span></div>;
 }
 function Beat({beat}){
