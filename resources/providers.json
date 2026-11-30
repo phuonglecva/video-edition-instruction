@@ -1,6 +1,6 @@
 {
   "version": "6.0",
-  "policy": "Provider catalog, not downloaded assets. Verify current terms, commercial use, attribution, API rights and cost per asset before caching. No private footage to third parties by default.",
+  "policy": "Provider catalog, not downloaded assets. Verify current terms, commercial use, attribution, API rights and cost per asset before caching. No private footage to third parties by default. Do not source SFX from GitHub repositories or repository SFX generator scripts. Use ElevenLabs or licensed external providers.",
   "providers": [
     {
       "id": "pixabay",
