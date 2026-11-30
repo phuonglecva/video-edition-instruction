@@ -23,3 +23,5 @@ Voice > reality > SFX > music. Verify exact voice model via provider (eleven_v4)
 
 ## Execution and output
 Work in isolated job folder: input(read-only), proxies, timeline, assets, renders. Save concise manifest of sources, presets, rights and blockers as needed. Render final directly. No separate preview, full output review, scoring, QA reports or auto-repair loop. Check only successful exit code, nonempty output and quick compatible media metadata if available. Fix actual render failures; do not rerender merely for review. QA only if explicitly requested. Runtime V6.2 overrides any older saved Canva QA/release score instructions. Never claim QA was performed. No private inputs or outputs in public git.
+
+Quy định loại bỏ FFmpeg áp dụng cả dependency chạy nội bộ. Server-side Remotion renderer thông thường dùng FFmpeg; dùng Remotion web renderer/WebCodecs nếu môi trường hỗ trợ và xác nhận pipeline không sử dụng FFmpeg. Không tuyên bố đã đáp ứng yêu cầu khi chưa xác minh. Nếu không khả thi, báo blocker và không tự chuyển renderer có FFmpeg. https://www.remotion.dev/docs/web-renderer
