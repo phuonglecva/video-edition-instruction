@@ -35,5 +35,8 @@ Cập nhật 2026-11-30. Áp dụng cùng README, Creative editing và Dynamic c
 - Chuyển cảnh: ưu tiên cut tự nhiên, action match và audio bridge khi chúng làm câu chuyện liền mạch; whoosh/wipe/zoom chỉ xuất hiện khi có nhiệm vụ.
 - Ít footage: rút gọn câu chuyện, tận dụng cỡ khung có giới hạn và graphic minh họa đúng ý; không lặp crop/zoom hoặc kéo dài bằng hiệu ứng.
 
+## Icon và minh họa theo ý
+Xem [Icon & illustration](ICON_ILLUSTRATION.md): dùng keyword illustration, action doodle, mini sequence, choice marker hoặc micro-interaction khi chúng giúp hiểu hơn và tăng sự gần gũi. Chọn phong cách và màu từ concept/footage; không rải emoji hoặc gắn pop/SFX vào mọi từ. Không coi icon là bằng chứng sự kiện, không giả tracking. Phối hợp với full-frame, insert, PIP hoặc graphic khi có nhiệm vụ, không bắt buộc split-screen.
+
 ## Visual map và thực thi
 Mỗi beat ghi phương án chọn, source in/out, nhiệm vụ kể chuyện, target/cỡ khung, start–hold–exit, màu tự chọn theo phân tích, caption theo audio thật, cue âm thanh và fallback cụ thể. Rà khả năng thực thi trong lúc dựng, tìm công cụ/asset hợp lệ cho hạng mục đã chốt. Danh mục preset/template chỉ mô tả lựa chọn, không chứng minh component đã chạy hoặc effect đã render. Nếu phương án phức tạp không thực hiện được, dùng fallback đã được cho phép và nói rõ giới hạn; không tự bỏ hiệu ứng đã duyệt. Giữ Remotion, không FFmpeg, không QA sau render mặc định.
