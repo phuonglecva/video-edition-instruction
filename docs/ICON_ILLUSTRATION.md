@@ -1,6 +1,9 @@
 # Icon và minh họa — thân thiện, có ý nghĩa
 Cập nhật 2026-11-30. Áp dụng cùng Dynamic colors và Visual options. Icon là một lựa chọn kể chuyện, không phải lớp emoji trang trí mặc định; không bắt mọi scene có icon. Giữ Remotion, source truth và NO QA sau render.
 
+## 0. Chủ động tìm hình để giải thích lời
+Áp dụng [Content enrichment](CONTENT_ENRICHMENT.md): chủ động map ý thoại sang cảnh trám/minh họa và thực hiện bằng source thật, icon/graphic hoặc asset có quyền phù hợp. Icon là một lựa chọn trong hệ hình ảnh, không thay thế cảnh thật chứng minh chi tiết sản phẩm/hành động. Khi thiếu góc quay, tìm cách minh họa trung thực, không chỉ lặp caption hoặc hứa thêm B-roll rồi bỏ.
+
 ## 1. Chọn từ ý thoại và hành động
 - Trong visual map, tìm ý có thể hiểu nhanh hơn bằng một hình nhỏ: đồ vật, hoạt động, bước làm, lựa chọn, bối cảnh hoặc một điểm nhấn nhẹ. Icon phải gắn với câu/keyword hoặc hành động đã xác minh.
 - Phân biệt icon minh họa một ý với bằng chứng footage. Hình chiếc cốc minh họa lời nói về cà phê không chứng minh creator vừa đi quán; không dùng graphic để bịa chuyến đi, phản ứng, công dụng hoặc kết quả.
