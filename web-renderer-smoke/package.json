@@ -1,0 +1,19 @@
+{
+  "name": "editor-auto-web-render",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src.jsx --bundle --format=esm --outfile=public/app.js --loader:.woff=file --loader:.woff2=file",
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "@remotion/media": "4.0.547",
+    "@remotion/web-renderer": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}
