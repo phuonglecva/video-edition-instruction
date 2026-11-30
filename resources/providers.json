@@ -3,6 +3,16 @@
   "policy": "Provider catalog, not downloaded assets. Verify current terms, commercial use, attribution, API rights and cost per asset before caching. No private footage to third parties by default.",
   "providers": [
     {
+      "id": "pixabay",
+      "url": "https://pixabay.com/sound-effects/",
+      "types": [
+        "sfx",
+        "music"
+      ],
+      "access": "permitted individual download; verify item and source",
+      "license": "Pixabay Content License; verify item and terms"
+    },
+    {
       "id": "kenney",
       "url": "https://kenney.nl/assets/interface-sounds",
       "types": [
