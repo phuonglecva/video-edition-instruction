@@ -21,20 +21,21 @@ Cập nhật 2026-11-30 theo brief user: ưu tiên sáng tạo, giảm cảm gi�
 
 ## 3. Màu và texture: chọn từ shot và câu chuyện
 - Palette cream/coral/mint/sky cũ là một lựa chọn, không công thức bắt buộc. Bắt đầu từ màu áo, thực phẩm, ánh sáng, không gian và sắc thái câu chuyện.
-- Chọn màu chữ trung tính phù hợp nền, một accent có vai trò; chỉ thêm màu thứ hai khi cần phân nhóm/so sánh. Không rải pastel, gradient, blob hoặc sticker theo thói quen.
-- Fashion tinh gọn: cân nhắc typography sạch, khoảng trống và màu trung tính có tương phản rõ. Accent có thể tương phản với outfit; không bắt buộc lấy cùng màu áo. Mẹ-bé vui: cân nhắc nét mềm và một accent ấm. Nấu ăn: ưu tiên màu món ăn thật và nhãn rõ. Đây là hướng thử, không template cố định.
+- Tự chọn họ màu, mức sáng/đậm, saturation và vai trò màu từ phân tích video/cảnh; giới hạn số màu theo thông tin cần truyền, không bắt buộc chữ trung tính hay một accent cố định. Không rải pastel, gradient, blob hoặc sticker theo thói quen.
+- Fashion tinh gọn: cân nhắc typography sạch, khoảng trống và màu trung tính có tương phản rõ. Accent có thể tương phản với outfit; không bắt buộc lấy cùng màu áo. Mẹ-bé vui: cân nhắc nét mềm và sắc thái hợp footage/cảm xúc, không bắt buộc accent ấm. Nấu ăn: ưu tiên màu món ăn thật và nhãn rõ. Đây là hướng thử, không template cố định.
 - Color correction theo shot: white balance/exposure/highlights/shot match trước grade. Không coi brightness/saturation tăng đều là color grading hoàn chỉnh; không đổi màu sản phẩm hoặc làm trắng da quá tay.
 - Texture mặc định không dùng. Chỉ thêm giấy/grain/cloth/gradient khi có lý do phù hợp concept, ở vùng graphic; không phủ lên mặt, da, thức ăn hoặc chi tiết chứng minh sản phẩm. Không vẽ texture lên áo để giả chất vải.
 - Thay đổi mật độ thiết kế: có shot để hình thật tự nói; graphic dày hơn chỉ ở ý cần giải thích. Khoảng trống là quyết định thiết kế.
 
-### 3A. Tách lớp màu trước khi hòa màu
-- Theo phản hồi bản set xanh ngày 2026-11-30: màu chữ/keyword quá gần áo và bối cảnh gây chìm. Ưu tiên độ đọc trên vùng nền thực; chỉ hòa màu nhận diện sau khi đã có độ tách.
-- Chia rõ màu chữ chính, màu nhấn và màu trang trí. Màu lấy từ footage có thể dùng cho swatch/border/graphic; tránh xanh nhạt trên áo xanh nhạt, cream trên tường be, trắng trên áo sáng. Hài hòa không đồng nghĩa cùng hue và cùng độ sáng.
-- Nền sáng ưu tiên ink đậm; nền tối ưu tiên off-white. Một accent ấm có độ đậm phù hợp có thể tách khỏi outfit xanh lạnh mà vẫn tinh tế. Không phủ neon, glow hoặc tăng saturation toàn cảnh.
-- Chọn màu thường và active đều dễ đọc, thêm underline/weight để active rõ mà không nhảy layout. Giữ treatment ổn định cả shot; xử lý biến động nền bằng vị trí/backing cục bộ thay vì đổi màu từng frame.
-- Áp dụng chi tiết, cặp màu gợi ý và trình tự xử lý trong [Caption & color contrast](CAPTION_STYLE.md#màu-chữ-và-nền-chuyển-động--cập-nhật-2026-11-30), cho cả headline, caption, callout và CTA. Xét nền thật trong lúc dựng, không thêm QA sau render.
+### 3A. Dynamic colors: phân tích video rồi resolve palette
+- Mỗi video có palette riêng dựa trên concept/cảm xúc, chủ thể, màu không gian, ánh sáng, độ sáng/đậm, saturation và biến động nền ngay vùng chữ. Không khởi đầu bằng một cặp màu cố định hay palette của video trước.
+- Cân nhắc các quan hệ màu thích hợp và tự chọn; không bắt buộc accent ấm, màu bổ túc, navy, off-white hoặc pastel. Đồng màu vẫn hợp lệ nếu đủ tách; tương phản hue không thay thế tương phản sáng tối.
+- Tách vai trò headline, caption thường/active, annotation, CTA, nền graphic và decoration; số lượng màu theo nhu cầu. Nhận diện đến từ vai trò, hierarchy, chất chữ và motion, không cần khóa một bộ HEX.
+- Palette tổng thể có thể có biến thể theo shot/beat để giải quyết nền thực. Giữ ổn định trong câu, chuyển theo ranh giới cảnh/ý có lý do; không random, đổi từng từ/frame hoặc nhấp nháy.
+- Chọn/đo cả trạng thái thường và active trên nền cục bộ, chỉnh vị trí hoặc backing nếu cần; không đổi màu da/sản phẩm để cứu chữ. Ghi lý do và token đã resolve theo video/cảnh vào timeline; không tái dùng làm mặc định cho video sau.
+- Chi tiết thực thi trong [Dynamic caption colors](CAPTION_STYLE.md#dynamic-colors-cho-caption-annotation-và-graphic). Đây là quyết định trong lúc dựng, giữ NO QA sau render.
 
-## 4. Sound-led editing và beat drop
+## 4.## 4. Sound-led editing và beat drop
 - Chọn nhạc theo cảm xúc, tiết tấu giọng và diễn biến; kiểm license và khả năng tải asset trước khi đưa vào plan thực thi. Tìm nguồn khác được phép nếu nguồn đầu lỗi; không dùng SFX từ GitHub.
 - Lập cue map từ file nhạc thật: phrase/build/drop/break/ending, transient cần nhấn và vị trí lời. BPM chỉ là gợi ý grid; dùng waveform/nghe được để xác định cue, không tự bịa timecode beat.
 - Beat drop có mục đích: chuẩn bị bằng nhịp/động tác/lời gợi mở → giảm hoặc ngắt music bed ngắn nếu hợp → reveal/shot mạnh rơi vào transient/drop → giữ payoff. Không cắt lời để ép drop, không tự ghép âm lượng lớn gây giật mình.
