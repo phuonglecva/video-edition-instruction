@@ -10,3 +10,6 @@ __pycache__/
 *.wav
 *.mp3
 *.key
+engine/public/job/
+engine/out/
+engine/job.json
