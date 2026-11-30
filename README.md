@@ -38,7 +38,7 @@ Không ép mọi kỹ thuật vào mọi cảnh. Baseline mỗi video: một hoo
 
 Mix hierarchy: **Voice → Reality → SFX → Music**. Giữ thoại gốc và tiếng hiện trường có giá trị; không che tiếng mẹ, bé hoặc âm thanh chứng minh hành động.
 - Music duck 6–10 dB khi có thoại; thấp hơn voice 12–18 dB.
-- SFX accent có thể nổi 4–8 dB trên music bed tại cue, nhưng không lấn voice. Chọn sound, timing, layering và xử lý SFX chìm theo [SFX Guide](SFX_GUIDE.md).
+- SFX accent có thể nổi 4–8 dB trên music bed tại cue, nhưng không lấn voice. Chọn sound signature theo [SFX Guide](SFX_GUIDE.md), ưu tiên ElevenLabs và thư viện được cấp phép như Pixabay. Không dùng SFX hay script tạo SFX từ repository GitHub.
 - Mix target −16 đến −14 LUFS-I; true peak ≤ −1 dBTP. Áp dụng thông số trong lúc mix, không nghe lại toàn bộ sau render mặc định.
 ElevenLabs v4: voice Mẹ Mít Dứa, ID 5OgQc7THj9iM54NFMnR7, tiếng Việt. Khi tải audio lỗi hoặc timeout, thực hiện [quy trình nhận media](docs/CLOUD_RUNBOOK.md#elevenlabs-voice--nhận-media-và-xử-lý-lỗi-tải). Kiểm phát âm/ngữ điệu; nếu không truy cập đúng voice hoặc sai ngôn ngữ, báo rõ, không tự thay giọng.
 
