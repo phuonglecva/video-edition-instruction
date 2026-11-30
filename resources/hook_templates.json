@@ -1,0 +1,73 @@
+{
+  "version": "6.2",
+  "required": [
+    "intro",
+    "outro"
+  ],
+  "templates": [
+    {
+      "id": "curiosity",
+      "intent": "question answered by footage",
+      "visual": "hook_question",
+      "caption": "question",
+      "sfx": "soft_hit"
+    },
+    {
+      "id": "contrast",
+      "intent": "two real contrasting actions",
+      "visual": "hook_snap or actual hook_split",
+      "caption": "contrast",
+      "sfx": "soft_hit"
+    },
+    {
+      "id": "reveal",
+      "intent": "actual result first",
+      "visual": "hook_snap",
+      "caption": "benefit/result",
+      "sfx": "whoosh + soft_hit if needed"
+    },
+    {
+      "id": "howto",
+      "intent": "concrete tutorial",
+      "visual": "hook_snap",
+      "caption": "question/utility",
+      "sfx": "tick or soft_hit"
+    },
+    {
+      "id": "review",
+      "intent": "actual demo",
+      "visual": "hook_question",
+      "caption": "problem/question",
+      "sfx": "soft_hit"
+    }
+  ],
+  "outro": [
+    {
+      "id": "comment",
+      "cta": "ask a specific relevant question",
+      "sfx": "chime"
+    },
+    {
+      "id": "save",
+      "cta": "save useful recipe/tip",
+      "sfx": "chime"
+    },
+    {
+      "id": "follow",
+      "cta": "follow for relevant next content",
+      "sfx": "soft_pop"
+    }
+  ],
+  "flash": {
+    "type": "local edge pulse",
+    "maxOpacity": 0.22,
+    "maxDurationMs": 220,
+    "noStrobe": true
+  },
+  "voice": {
+    "id": "5OgQc7THj9iM54NFMnR7",
+    "model": "eleven_v4",
+    "language": "vi",
+    "relativeIntroGainDb": 1
+  }
+}

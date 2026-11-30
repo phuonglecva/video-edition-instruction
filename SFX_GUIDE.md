@@ -69,3 +69,6 @@ Trong lúc dựng: cue đúng frame; sound đúng loại; không lặp vô cớ;
 Use resources/providers.json and original scripts/generate_sfx.py fallback when network/API blocked. Search/cache only with verified item and API rights, record cue offset and actual asset metadata. No private footage or voice files committed; never silently replace required voice. Use known procedural SFX or audition only when selecting new assets; do not claim a professional asset library has been downloaded.
 
 V6.1: không có bước nghe lại toàn bộ hoặc QA âm thanh sau render mặc định; giữ các tiêu chuẩn mix ngay trong lúc dựng.
+
+## Hook V6.2 — dynamic contrast
+First seconds: one licensed impact on frame 0 or exact action/keyword cue, optional riser before payoff, local music duck. Boost opening voice +1–2 dB vs body only with headroom, hit +4–8 dB vs music not voice, limiter/normalization in mix. No blanket volume boost, strobe or startling sounds. Outro soft chime and music resolve. See docs/HOOK_OUTRO.md. No post-render QA.

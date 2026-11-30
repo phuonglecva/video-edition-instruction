@@ -1,5 +1,5 @@
 {
-  "version": "6.0",
+  "version": "6.2",
   "status": "parameter catalog; implement/test components at runtime, not claim prebuilt engine",
   "palette": {
     "cream": "#fff9f4",
@@ -71,6 +71,24 @@
       "id": "payoff_hit",
       "type": "motion",
       "params": "soft scale and hold",
+      "sfx": "chime"
+    },
+    {
+      "id": "hook_snap",
+      "type": "motion",
+      "params": "1→1.15→1.05; 0–350ms; localized edge pulse",
+      "sfx": "impact"
+    },
+    {
+      "id": "hook_question",
+      "type": "caption",
+      "params": "aligned word-level, question emphasis, active scale 90→115→100%",
+      "sfx": "impact"
+    },
+    {
+      "id": "outro_cta",
+      "type": "caption",
+      "params": "aligned word-level + animated CTA pill",
       "sfx": "chime"
     }
   ],
