@@ -1,3 +1,5 @@
+
+> Quy tắc mới: Không dùng server-side renderer hoặc FFmpeg khi chúng gọi FFmpeg nội bộ. Xem [Web Renderer smoke test](../web-renderer-smoke/README.md). Các lệnh server-side và chỉ dẫn FFmpeg cũ bên dưới chỉ là lịch sử, không áp dụng.
 # Remotion CPU starter (V6)
 This is starter source, not a verified full editor. Extend per job; validate on actual runtime.
 From engine/ run npm init -y (if package.json not present), npm install --save-exact remotion @remotion/cli react react-dom, ensuring Remotion packages share one version; preserve lockfile for reproducibility. If network unavailable, check existing dependencies, do not pretend install succeeded. Use npx remotion browser ensure only if allowed. Only if renderer is unverified or failing, run npx remotion render src/index.jsx Smoke out/smoke.mp4 --concurrency=1. Check command exit/file.
