@@ -51,6 +51,9 @@ Cập nhật 2026-11-30 theo brief user: ưu tiên sáng tạo, giảm cảm gi�
 - Ramp có điểm vào/ra theo hành động: tăng tốc phần chờ hợp lệ → giảm tốc ở khoảnh khắc cần thấy → trở về nhịp. Ánh xạ source time liên tục, không nhảy frame vô cớ.
 - Giữ voice độc lập tốc độ hình khi phù hợp; không vô tình đổi giọng/pitch hoặc biến nhịp ăn của bé thành claim sai. Căn sound vào khoảnh khắc hình thực sau retiming.
 
+## 6A. Biến thể visual theo footage
+Áp dụng [Visual options](VISUAL_OPTIONS.md): split-screen không bắt buộc và không là lựa chọn mở đầu mặc định. Sinh động đến từ shot/moment, biến đổi nhịp, cỡ khung và âm thanh có ý; chọn full-frame hero, detail sequence, action/match cut, B-roll audio bridge, A→B toggle, PIP, freeze/replay, focus, reveal/mask, graphic hoặc montage khi từng cách giúp hiểu rõ hơn. Có thể giữ reaction/tiếng thật với rất ít graphic. Chọn vài biến thể hợp một concept, không chạy checklist, random template hoặc ép mọi video có cùng hook/payoff. Cân nhắc nội bộ các hướng khả thi và ghi lý do chọn cùng fallback theo nguồn thực.
+
 ## 6. Motion graphics có ý tưởng
 - Storyboard ngắn cho graphic quan trọng: ý cần hiểu → hình thức → điểm nhìn → chuyển động → âm thanh → kết nối lại footage.
 - Dùng graphic để giải thích quan hệ/so sánh/trình tự; không chỉ dựng chữ nổi lên trên nền cream. Có thể thiết kế editorial typography, collage từ ảnh thật, silhouette/cutout, đường dẫn theo hành động, chuyển hình theo liên hệ thật.
