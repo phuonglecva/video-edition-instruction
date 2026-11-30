@@ -1,4 +1,6 @@
 # A-roll, B-roll, full-screen animation và art direction
+
+**Cập nhật ưu tiên:** đọc [Creative editing](CREATIVE_EDITING.md) cùng guide này. Theo brief mới nhất của user, chủ động thiết kế riêng theo footage; các font size, palette và texture bên dưới chỉ là điểm bắt đầu. Không áp pastel, hộp bo góc, chữ đậm hoặc bounce đồng loạt. Guide Creative editing được ưu tiên khi ví dụ cũ tạo cảm giác khuôn mẫu. Canva chưa được sửa trong cập nhật này; áp brief mới của user khi có khác biệt.
 Áp dụng từ các video tiếp theo của @thunganday1. Đọc cùng README và Canva Family Motion V5. Đây là hướng dẫn thực thi bổ sung, không thay thế concept và thiết kế đã xuất bản trên Canva. Nếu khác nhau, ưu tiên brief mới nhất của user; báo rõ xung đột thực tế. Giữ quy định không FFmpeg và không QA sau render mặc định.
 
 ## 1. Phân vai hình ảnh trước khi dựng
