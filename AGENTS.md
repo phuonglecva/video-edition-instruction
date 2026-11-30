@@ -7,3 +7,5 @@ Remotion for picture, audio, captions and render. Do not invoke FFmpeg/FFprobe o
 MANDATORY INTRO/OUTRO: every EDIT, no reminder: first beat actual footage hook + eleven_v4 Mẹ Mít Dứa voice + aligned kinetic caption + visual impact + audible licensed SFX; last beat real payoff + same voice + CTA animation + soft SFX. Reuse HookOutro.jsx. Curiosity must be answered by source; no strobe/full-frame flash, no clipping. Only skip if explicitly requested. No separate QA.
 
 SFX: follow SFX_GUIDE.md for choosing signature/editor sounds, use ElevenLabs or licensed external providers, never source sound effects or generate them with scripts from GitHub. Disclose unavailable SFX and do not claim an unverified sound is the original.
+
+Quy định loại bỏ FFmpeg áp dụng cả dependency chạy nội bộ. Server-side Remotion renderer thông thường dùng FFmpeg; dùng Remotion web renderer/WebCodecs nếu môi trường hỗ trợ và xác nhận pipeline không sử dụng FFmpeg. Không tuyên bố đã đáp ứng yêu cầu khi chưa xác minh. Nếu không khả thi, báo blocker và không tự chuyển renderer có FFmpeg. https://www.remotion.dev/docs/web-renderer
