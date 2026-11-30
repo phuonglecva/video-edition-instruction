@@ -14,5 +14,5 @@ Caption đọc tự nhiên, tinh tế và đồng bộ lời nói. Ở video set
 
 ## Thực thi
 - Remotion: giữ một wrapper cho cả cụm, layout ổn định, dùng word timing thực và nội suy alpha/clip/transform theo frame. Tách hiệu ứng chữ và nền, không dùng nền đặc mặc định. Nền chỉ xuất hiện khi shot cần tăng độ đọc.
-- FFmpeg fallback: dùng ASS karaoke đúng thời gian hoặc overlay có alpha và motion tương đương. Tránh BorderStyle opaque box mặc định và việc tạo event làm nền giật từng từ. Nếu công cụ không hỗ trợ kỹ thuật đã duyệt, chọn cách gần nhất và nêu rõ khi bàn giao.
+- Dựng caption qua Remotion Web Renderer và component tương thích. Nếu môi trường chưa chạy được, nêu blocker và tiếp tục phần độc lập theo README. Không sử dụng FFmpeg hoặc fallback FFmpeg.
 - Áp dụng ngay trong lúc dựng. Runtime V6.2 giữ NO QA mặc định, không thêm bước xem lại toàn video, chấm điểm hoặc tự render lại.
