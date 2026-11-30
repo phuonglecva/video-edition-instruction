@@ -1,17 +1,20 @@
 import React from 'react';
 import {createRoot} from 'react-dom/client';
-import {AbsoluteFill, Sequence, useCurrentFrame} from 'remotion';
-import {Video, Audio} from '@remotion/media';
+import {ProComposition} from './ProComposition.jsx';
 import {renderMediaOnWeb, canRenderMediaOnWeb} from '@remotion/web-renderer';
 
 function Scene({videoUrl, voiceUrl, sfxUrl}) {
-  const frame = useCurrentFrame();
-  return <AbsoluteFill style={{backgroundColor:'#263247'}}>
-    <Video src={videoUrl} style={{width:'100%',height:'100%',objectFit:'cover'}} />
-    <Sequence from={3}><Audio src={voiceUrl} volume={0.8}/></Sequence>
-    <Sequence from={2}><Audio src={sfxUrl} volume={0.25}/></Sequence>
-    <div style={{position:'absolute',bottom:70,left:20,right:20,textAlign:'center',font:'bold 24px sans-serif',color:frame<25?'white':'#ff718a',textShadow:'0 2px 4px black'}}>Cổ mở hay cổ cao?</div>
-  </AbsoluteFill>;
+  return <ProComposition
+    beats={[
+      {id:'opening',src:videoUrl,out_in_frame:0,out_out_frame:30,source_in_frame:0,muted:true,
+       zoom:[1,1.08,1.03],callouts:[{text:'Chi tiết',keyframes:[{frame:3,x:500,y:900},{frame:25,x:540,y:880}],labelOffset:{x:-260,y:-170}}]},
+      {id:'comparison',out_in_frame:30,out_out_frame:60,
+       split:{first:{src:videoUrl,trimBefore:0},second:{src:videoUrl,trimBefore:20}}}
+    ]}
+    words={[{text:'Cổ',start_ms:100,end_ms:350},{text:'mở',start_ms:350,end_ms:650},
+      {text:'hay',start_ms:700,end_ms:920},{text:'cổ',start_ms:950,end_ms:1200},{text:'cao?',start_ms:1200,end_ms:1700}]}
+    audio={[{src:voiceUrl,startFrame:3,durationInFrames:55,volume:.8},
+      {src:sfxUrl,startFrame:2,durationInFrames:25,volume:.25}]}/>;
 }
 function App() {
   const [status,setStatus]=React.useState('Chọn video, voice và SFX');
@@ -21,11 +24,11 @@ function App() {
     try {
       if(!files.video||!files.voice||!files.sfx)throw new Error('Cần chọn cả ba file');
       setStatus('Đang kiểm tra hỗ trợ');
-      const capability=await canRenderMediaOnWeb({width:270,height:480,videoCodec:'h264',audioCodec:'aac'});
+      const capability=await canRenderMediaOnWeb({width:1080,height:1920,videoCodec:'h264',audioCodec:'aac'});
       if(!capability.canRender){setStatus('Không hỗ trợ: '+JSON.stringify(capability));return;}
       setStatus('Đang render');
       const urls=[files.video,files.voice,files.sfx].map(file=>URL.createObjectURL(file));
-      const result=await renderMediaOnWeb({composition:{id:'Test',component:Scene,durationInFrames:60,fps:30,width:270,height:480,defaultProps:{videoUrl:urls[0],voiceUrl:urls[1],sfxUrl:urls[2]}},isProduction:false});
+      const result=await renderMediaOnWeb({composition:{id:'Test',component:Scene,durationInFrames:60,fps:30,width:1080,height:1920,defaultProps:{videoUrl:urls[0],voiceUrl:urls[1],sfxUrl:urls[2]}},isProduction:false});
       const blob=await result.getBlob();
       const url=URL.createObjectURL(blob); const link=document.createElement('a'); link.href=url; link.download='remotion-smoke.mp4'; link.click();
       setStatus('Hoàn tất '+blob.size+' bytes');
