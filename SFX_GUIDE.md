@@ -54,7 +54,7 @@ Prompt mẫu:
 - Comedy: `Short soft comedic trombone boo-womp, clean isolated one-shot, no background music.`
 
 ## Bản quyền và tiêu chuẩn khi dựng
-Chỉ dùng SFX có license rõ ràng hoặc âm thanh tự tạo; không rip meme/audio từ video người khác. Sound viral không đồng nghĩa được miễn bản quyền. Với nội dung quảng bá/TikTok Shop, ưu tiên nhạc TikTok Commercial Music Library hoặc nguồn có quyền thương mại; kiểm tra license SFX riêng.
+Chỉ dùng SFX từ nhà cung cấp được cấp phép hoặc từ ElevenLabs; không rip meme/audio từ video người khác. Sound viral không đồng nghĩa được miễn bản quyền. Với nội dung quảng bá/TikTok Shop, ưu tiên nhạc TikTok Commercial Music Library hoặc nguồn có quyền thương mại; kiểm tra license SFX riêng.
 
 Trong lúc dựng: cue đúng frame; sound đúng loại; không lặp vô cớ; visual đi cùng; SFX nổi trên nhạc; voice/reality vẫn rõ; không clipping; không có meme gây tổn thương/phơi bày trẻ; nguồn/license đã rõ.
 
@@ -66,7 +66,7 @@ Trong lúc dựng: cue đúng frame; sound đúng loại; không lặp vô cớ;
 - [TikTok — Commercial Music Library](https://ads.tiktok.com/resources/help/article/commercial-music-library?lang=en)
 
 ## Cloud runtime V6
-Ưu tiên ElevenLabs SFX và thư viện được cấp phép như Pixabay cho SFX biên tập. Dùng resources/providers.json và chỉ dùng scripts/generate_sfx.py khi không lấy được nguồn trên, phải báo rõ fallback. Search/cache only with verified item and API rights, record cue offset and actual asset metadata. No private footage or voice files committed; never silently replace required voice. Use known procedural SFX or audition only when selecting new assets; do not claim a professional asset library has been downloaded.
+Ưu tiên ElevenLabs SFX và thư viện được cấp phép như Pixabay cho SFX biên tập. Dùng resources/providers.json. Không dùng SFX hoặc script tạo SFX từ GitHub/repository, kể cả scripts/generate_sfx.py. Khi không lấy được nguồn được phép, tiếp tục các phần dựng khác và báo rõ hạng mục SFX còn thiếu. Search/cache only with verified item and API rights, record cue offset and actual asset metadata. No private footage or voice files committed; never silently replace required voice. Audition suitable licensed SFX when selecting new assets; do not claim a professional asset library has been downloaded.
 
 V6.1: không có bước nghe lại toàn bộ hoặc QA âm thanh sau render mặc định; giữ các tiêu chuẩn mix ngay trong lúc dựng.
 
@@ -78,3 +78,10 @@ First seconds: one licensed impact on frame 0 or exact action/keyword cue, optio
 - Pixabay Content License cho phép sử dụng, chỉnh sửa trong tác phẩm theo điều khoản, không phân phối lại file gốc độc lập. Lưu source URL, tác giả, ngày lấy, giấy phép, thời lượng và cue trong manifest nội bộ. Xem https://pixabay.com/service/license-summary/.
 - 2026-11-30 đã thử ElevenLabs `eleven_text_to_sound_v2`, tạo một whoosh, tải MP3 và FFprobe nhận audio. Danh sách model báo có v3 nhưng schema generate hiện chỉ cho phép chọn v2, nên chưa xác nhận gọi được v3 qua giao diện này. Pixabay đã tải thử asset Whoosh Transition của SoundReality https://pixabay.com/sound-effects/film-special-effects-whoosh-transition-208040/ và FFprobe nhận MP3. Kết quả là tại thời điểm thử, không bảo đảm truy cập ở phiên khác.
 - Tải lại khi lỗi mạng tạm thời theo CLOUD_RUNBOOK, không vượt giới hạn truy cập. Ghi rõ nguồn thực dùng và báo blocker nếu không lấy được SFX mong muốn. Không coi file tồn tại là bằng chứng chất âm phù hợp.
+
+## Chọn sound nổi tiếng và signature
+- Chọn theo hành động, cảm xúc và nhịp câu chuyện. Với mỗi cue, xác định loại sound, thời lượng, chất âm, độ mạnh và vị trí transient. Tra bằng tên phổ biến lẫn mô tả âm thanh, ví dụ “vine boom impact”, “record scratch”, “comedic rimshot”, “camera shutter”, “bubble pop”, “sparkle chime”, “fast whoosh”, “suspense riser” hoặc “comedy fail trombone”. Tên là từ khóa tìm kiếm, không khẳng định mọi bản mang tên đó là bản gốc hoặc được cấp phép.
+- Tìm trước trong Pixabay, Mixkit, Freesound hoặc thư viện có quyền sử dụng phù hợp, hoặc tạo sound bằng ElevenLabs. Với sound đặc trưng của thương hiệu/tác phẩm, chỉ sử dụng bản cụ thể khi xác minh quyền cho nền tảng và mục đích, gồm thương mại nếu là quảng cáo. Khi không xác minh được, chọn âm tương tự theo mô tả đặc tính hoặc tạo sound mới, không khẳng định đó là bản gốc.
+- Kiểm trang asset và điều khoản thực tế, quyền sử dụng thương mại, attribution và hạn chế phân phối. Lưu URL trang asset, tên, tác giả, license, ngày lấy, duration và cue offset trong manifest nội bộ. Với ElevenLabs lưu model, prompt, generation ID và quyền của gói đang dùng. Chỉ gọi “bản gốc” hoặc tên chính thức khi đã xác minh được nguồn.
+- Khi công cụ nghe có sẵn, nghe và so sánh ngắn các ứng viên cho từng cue, chọn transient rõ, đuôi gọn và phù hợp footage. Khi không nghe được, nêu hạn chế, không khẳng định đã nghe hoặc sound giống bản nổi tiếng. Phối cue theo timeline, không che thoại; tôn trọng trẻ và tránh làm tiếng meme thành công cụ chế giễu.
+- Không dùng SFX từ repo GitHub hay script tạo SFX trong repo làm nguồn cho video. Nếu provider gặp lỗi, thử lại trong phạm vi quyền và tìm nhà cung cấp khác phù hợp. Ghi rõ thiếu SFX nếu chưa có nguồn hợp lệ.
