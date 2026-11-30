@@ -7,6 +7,7 @@
 - A-roll: lớp kể chuyện chính, thường là Thu Ngân nói trực tiếp; voice gốc hoặc VO dẫn dắt có thể tiếp tục khi hình chuyển sang B-roll. Giữ câu có trải nghiệm, thông tin và cảm xúc thật; cắt filler/lặp nhưng đủ chủ-vị và bối cảnh.
 - B-roll: hình bổ sung có nhiệm vụ minh họa, chứng minh, bổ sung bối cảnh hoặc che jump cut. Ưu tiên footage thật đúng sản phẩm/hành động; cảnh cận khóa áo, thao tác nấu, tổng thể outfit, đồ dùng đang được sử dụng. Crop từ A-roll là insert từ cùng góc, không coi là cảnh quay mới hoặc bằng chứng mới.
 - Full-screen animation: một composition đồ họa chiếm toàn khung, kết hợp chữ, shape, icon, ảnh/clip thật, chuyển động và âm thanh. Dùng cho câu hỏi, so sánh, trình tự, tóm tắt và ý khó minh họa bằng footage. Một dòng chữ trên A-roll chỉ là overlay, không gọi là animation toàn màn hình.
+- Xem [Visual options](VISUAL_OPTIONS.md) để chọn cách thể hiện: split-screen chỉ là một phương án; không bắt buộc dùng ở hook/body/payoff. So sánh nối tiếp, full-frame reveal, detail insert, action/match cut, freeze, PIP, audio bridge và graphic đều được cân nhắc theo bằng chứng và mục đích.
 - Mỗi plan phải đánh giá cả ba loại và chủ động áp dụng khi có ích. Không ép tỷ lệ hay số lượng cố định; không kéo dài hoặc thêm cảnh chỉ để đủ kỹ thuật. Với video nói trước camera, chủ động tìm B-roll/insert và graphic beats để làm rõ các ý quan trọng.
 - Nếu thiếu footage minh họa: tìm source user đã cấp, dùng insert/crop có giới hạn, diagram/icon hoặc asset được cấp phép; hình tạo/stock phải nhận diện là minh họa. Không dựng sản phẩm khác thành bằng chứng của sản phẩm đang review.
 
@@ -15,7 +16,7 @@
 | --- | --- | --- |
 | Cảm nhận/trải nghiệm cá nhân | A-roll | Giữ mặt và nhịp nói, chỉ punch-in khi có ý cần nhấn |
 | Chi tiết hoặc thao tác | B-roll thật | Cắt cận đúng đối tượng theo keyword; arrow/callout neo chính xác nếu cần |
-| So sánh hai trạng thái | Hai cảnh thật | Split-screen có nhãn rõ; giữ điều kiện/ngữ cảnh để tránh so sánh sai |
+| So sánh hai trạng thái | Hai cảnh thật | Chọn A→B toggle, match-position cut, PIP, card nối tiếp hoặc split-screen nếu cần xem đồng thời; nhãn rõ, giữ đúng điều kiện/ngữ cảnh |
 | Các bước thực hiện | B-roll + số bước | Giữ trình tự; có thể chèn animation tóm tắt |
 | Khái niệm, câu hỏi, ý tổng kết | Full-screen animation | Một thông điệp mỗi màn, phân cấp rõ, trả hình về footage đúng nhịp |
 | Thông số/giá/thành phần | Footage hoặc graphic | Chỉ dùng giá trị, đơn vị, điều kiện và nguồn đã xác minh |
@@ -57,7 +58,7 @@ Texture là vật liệu thị giác có chủ đích, không phải lớp noise
 ## 6. Cấu trúc full-screen animation
 - Mỗi màn có một ý chính, thứ tự nhìn: đối tượng/bằng chứng → headline/so sánh → thông tin phụ.
 - Thiết kế start–hold–exit rõ; ví dụ entrance 180–320ms, hold theo voice, exit 150–250ms, chỉnh theo nội dung. Dùng easing mượt, tránh linear cơ học cho typography.
-- Chọn chuyển động theo ý: so sánh → hai panel vào cân bằng; trình tự → từng bước xuất hiện theo lời; reveal → mask theo hướng phù hợp; câu hỏi → kinetic headline + hai lựa chọn.
+- Chọn chuyển động theo ý: so sánh → đổi giữa hai trạng thái thật, card nối tiếp, PIP hoặc hai panel nếu xem đồng thời có ích; trình tự → từng bước xuất hiện theo lời; reveal → mask theo hướng phù hợp; câu hỏi → kinetic headline + hai lựa chọn.
 - Nếu tách chủ thể để tạo chiều sâu, dùng mask/roto đúng biên. Geometric wipe chỉ được gọi là chuyển cảnh hình học.
 - Cue SFX gắn entrance/reveal/keyword; dùng asset thật có quyền và duck nhạc dưới lời. Không dùng strobe/flash toàn màn hoặc âm lượng gây giật mình.
 - Dựng bằng Remotion/React tương thích Web Renderer; chủ động tìm font, texture, icon, ảnh và âm thanh cần thiết. Template phải chỉnh cho từng video, không dùng một animation cho mọi chủ đề.
