@@ -35,7 +35,7 @@ Cập nhật 2026-11-30 theo brief user: ưu tiên sáng tạo, giảm cảm gi�
 - Chọn/đo cả trạng thái thường và active trên nền cục bộ, chỉnh vị trí hoặc backing nếu cần; không đổi màu da/sản phẩm để cứu chữ. Ghi lý do và token đã resolve theo video/cảnh vào timeline; không tái dùng làm mặc định cho video sau.
 - Chi tiết thực thi trong [Dynamic caption colors](CAPTION_STYLE.md#dynamic-colors-cho-caption-annotation-và-graphic). Đây là quyết định trong lúc dựng, giữ NO QA sau render.
 
-## 4.## 4. Sound-led editing và beat drop
+## 4. Sound-led editing và beat drop
 - Chọn nhạc theo cảm xúc, tiết tấu giọng và diễn biến; kiểm license và khả năng tải asset trước khi đưa vào plan thực thi. Tìm nguồn khác được phép nếu nguồn đầu lỗi; không dùng SFX từ GitHub.
 - Lập cue map từ file nhạc thật: phrase/build/drop/break/ending, transient cần nhấn và vị trí lời. BPM chỉ là gợi ý grid; dùng waveform/nghe được để xác định cue, không tự bịa timecode beat.
 - Beat drop có mục đích: chuẩn bị bằng nhịp/động tác/lời gợi mở → giảm hoặc ngắt music bed ngắn nếu hợp → reveal/shot mạnh rơi vào transient/drop → giữ payoff. Không cắt lời để ép drop, không tự ghép âm lượng lớn gây giật mình.
