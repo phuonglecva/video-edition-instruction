@@ -1,0 +1,6 @@
+# Release gate V6
+Same Family Motion score: Story/source 25, VFX/motion 20, color 15, audio 15, caption 10, safety/clarity 15. Optional target 85/100 after calibration; score never overrides hard gates. 
+Hard gates: source trace per line, hook payoff, chronology, child privacy/dignity, authorized assets, required voice, playable full MP4, no missing approved effects or undisclosed fallback, caption word sync, visible framing, no clipping. 
+Technical: ffprobe duration streams and size; ffmpeg decode to null, blackdetect/freezedetect/silencedetect/ebur128 (inspect intentional holds), inspect sample frames at transitions, masks and start/mid/end track, measure -16 to -14 LUFS-I and true peak <= -1 dBTP. Verify A/V sync and final caption alignment against audio; do not claim subjective listen if unavailable. 
+Creative: inspect whole output and relevant dense frames; assess hook, action beats, pace, tone, readability, SFX timing, shot matching. Use vision/audio tools where available; VMAF only reference encoding quality; optional DOVER not a storytelling score. 
+Repair loop: timestamp, severity, evidence, patch, rerender, recheck. Maintain qa.json with PASS/FAIL/NOT_RUN for every hard check, exact fallback and tool results. Any required NOT_RUN/FAIL => HOLD; clearly distinguish playable draft from final. 

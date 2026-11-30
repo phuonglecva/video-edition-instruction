@@ -1,0 +1,96 @@
+{
+  "version": "6.0",
+  "status": "parameter catalog; implement/test components at runtime, not claim prebuilt engine",
+  "palette": {
+    "cream": "#fff9f4",
+    "navy": "#263247",
+    "coral": "#ff718a",
+    "mint": "#a8e6cf",
+    "sky": "#9adcf5"
+  },
+  "fonts": {
+    "headline": "Be Vietnam Pro ExtraBold",
+    "body": "Nunito Sans SemiBold"
+  },
+  "presets": [
+    {
+      "id": "hook_split",
+      "type": "split screen",
+      "params": "two real matched actions; 0–2s",
+      "sfx": "soft impact"
+    },
+    {
+      "id": "punch_detail",
+      "type": "zoom",
+      "params": "1.10–1.18x; 180–320ms",
+      "sfx": "pop"
+    },
+    {
+      "id": "reveal_wipe",
+      "type": "mask reveal",
+      "params": "direction of movement; 8–16px feather",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "tracked_label",
+      "type": "tracking",
+      "params": "keyframes or optical flow; hide on drift",
+      "sfx": "tick"
+    },
+    {
+      "id": "freeze_label",
+      "type": "freeze",
+      "params": "6–10 frames, respectful",
+      "sfx": "soft pop"
+    },
+    {
+      "id": "action_ramp",
+      "type": "speed",
+      "params": "100→70→100% if FPS allows",
+      "sfx": "whoosh"
+    },
+    {
+      "id": "karaoke",
+      "type": "caption",
+      "params": "word timestamps; 2–5 words; 2 lines",
+      "sfx": "none"
+    },
+    {
+      "id": "keyword_pop",
+      "type": "caption",
+      "params": "96→106→100%; 160–220ms wipe",
+      "sfx": "tick"
+    },
+    {
+      "id": "match_cut",
+      "type": "transition",
+      "params": "real visual relationship",
+      "sfx": "optional whoosh"
+    },
+    {
+      "id": "payoff_hit",
+      "type": "motion",
+      "params": "soft scale and hold",
+      "sfx": "chime"
+    }
+  ],
+  "mix": {
+    "lufs_i": [
+      -16,
+      -14
+    ],
+    "true_peak_max": -1,
+    "duck_db": [
+      6,
+      10
+    ],
+    "music_below_voice_db": [
+      12,
+      18
+    ],
+    "sfx_above_music_db": [
+      4,
+      8
+    ]
+  }
+}

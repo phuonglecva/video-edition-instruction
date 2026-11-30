@@ -64,3 +64,6 @@ Trước khi giao: cue đúng frame; sound đúng loại; không lặp vô cớ;
 - [Adobe — Essential Sound](https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/audio-editing-with-essential-sound-panel.html)
 - [Adobe — Automatic Ducking](https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/automatically-duck-audio.html)
 - [TikTok — Commercial Music Library](https://ads.tiktok.com/resources/help/article/commercial-music-library?lang=en)
+
+## Cloud runtime V6
+Use resources/providers.json and original scripts/generate_sfx.py fallback when network/API blocked. Search/cache only with verified item and API rights, record cue offset and actual asset metadata. No private footage or voice files committed; never silently replace required voice. Procedural SFX must be auditioned; do not claim a professional asset library has been downloaded.

@@ -2,6 +2,9 @@
 
 Trước mỗi video, đọc README mới nhất trên nhánh mặc định và mở **Family Motion V5 — Bright Action Playbook** trên Canva: https://www.canva.com/d/whofJbatnVr0olK (design ID DAHcNZKJ4X4). Đọc đúng trang liên quan footage. Khi tiếp tục job cũ, kiểm tra thay đổi của cả GitHub và Canva. GitHub quản lý source, transcript, script, voice, edit, render, QA; Canva quản lý audience, concept, hook/payoff/CTA, visual identity, caption, motion, VFX/SFX và release gate. Không đọc được nguồn nào thì báo rõ và dừng trước khi chốt plan/render.
 
+## 0. Codex / ChatGPT cloud-first (runtime V6, tương thích visual V5)
+Không yêu cầu PC/RTX/GPU cá nhân, không dùng CapCut. Agent phải preflight quyền đọc source, sandbox, CPU/RAM/disk, FFmpeg/FFprobe, Node/npm, Python, Chromium, network và API. Không mặc định có GPU, persistent cache, internet, shell hoặc connector. Nếu thiếu file thật, không giả render. Đọc [AGENTS.md](AGENTS.md), [cloud runbook](docs/CLOUD_RUNBOOK.md), [media registry](resources/providers.json), [preset catalog](resources/presets.json), [QA](docs/QA.md). Các file này là runtime V6; Canva Family Motion V5 vẫn là visual baseline cho tới khi bản nháp V6 được duyệt và lưu. Không coi bản nháp Canva là nguồn đã xuất bản.
+Ưu tiên CPU và công cụ sẵn có, tải dependency chỉ khi được phép; dùng API/connector đã cấp quyền, kiểm quyền và chi phí; không đưa footage trẻ ra ngoài nếu chưa có quyền phù hợp. Full delivery trong phiên làm việc hiện tại, không hứa chạy nền. Chạy smoke test Remotion trước khi dựng toàn video. Lưu artifact trong workspace và giao link thật nếu môi trường hỗ trợ.
 ## 1. Nhận source và lập plan
 - Tự xem footage theo timestamp, nghe/trích audio và transcribe tiếng Việt bằng công cụ sẵn có; đối chiếu transcript với hình. Không yêu cầu user gửi lại transcript nếu có thể tự lấy.
 - Nếu transcript không lấy được hoặc không đáng tin sau khi đã thử, vẫn hoàn thành plan bằng hành động/hình ảnh có thật và brief đã xác minh. Đánh dấu lời tự viết là NEW VO; không gán thành thoại gốc, không bịa lời, timecode, trải nghiệm, cảm xúc hay sự kiện.
@@ -52,4 +55,4 @@ Render MP4 thật từ Remotion; FFmpeg hỗ trợ mix/encode. Xem và nghe toà
 - Color: WB/exposure cân bằng, shot match, sáng tự nhiên; da và sản phẩm trung thực.
 - Audio: voice rõ; tiếng thật có giá trị được giữ; SFX nổi nhưng không lấn; không clipping, true peak ≤ −1 dBTP.
 - Safety: bảo vệ privacy và phẩm giá trẻ. Lỗi nghiêm trọng hoặc claim không nguồn phải HOLD và sửa, không dùng điểm số để bỏ qua.
-Handoff gồm source map + script decisions + Remotion project + final MP4 + QA note. Preview chỉ để QA/sửa; bàn giao final sau khi pass. Chưa duyệt thì chưa phát hành. Tên file YYMMDD_slug_v01; giữ source nguyên bản. Repo chỉ lưu instruction, không commit footage/audio riêng tư hoặc API keys.
+Handoff gồm source map + script decisions + Remotion project + final MP4 + QA note. Preview chỉ để QA/sửa; bàn giao final sau khi pass. Chưa duyệt thì chưa phát hành. Tên file YYMMDD_slug_v01; giữ source nguyên bản. Repo lưu instruction, code/preset, manifest và tài nguyên được cấp phép; không commit footage/audio riêng tư, voice clone, API keys hoặc media chưa rõ quyền.

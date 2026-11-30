@@ -1,0 +1,91 @@
+{
+  "version": "6.0",
+  "policy": "Provider catalog, not downloaded assets. Verify current terms, commercial use, attribution, API rights and cost per asset before caching. No private footage to third parties by default.",
+  "providers": [
+    {
+      "id": "kenney",
+      "url": "https://kenney.nl/assets/interface-sounds",
+      "types": [
+        "sfx"
+      ],
+      "access": "licensed pack/manual or permitted download",
+      "license": "verify CC0 on pack"
+    },
+    {
+      "id": "mixkit",
+      "url": "https://mixkit.co/free-sound-effects/",
+      "types": [
+        "sfx",
+        "music",
+        "video"
+      ],
+      "access": "permitted individual download; no scraping",
+      "license": "verify per type/item"
+    },
+    {
+      "id": "freesound",
+      "url": "https://freesound.org/docs/api/",
+      "types": [
+        "sfx"
+      ],
+      "access": "API authorized commercial use only",
+      "license": "prefer CC0; API separate terms"
+    },
+    {
+      "id": "elevenlabs",
+      "url": "https://elevenlabs.io/docs/overview/capabilities/sound-effects",
+      "types": [
+        "sfx",
+        "voice",
+        "alignment"
+      ],
+      "access": "authorized connector/API, quota check",
+      "license": "verify plan"
+    },
+    {
+      "id": "lottie",
+      "url": "https://lottiefiles.com/",
+      "types": [
+        "animation"
+      ],
+      "access": "permitted download",
+      "license": "verify item license"
+    },
+    {
+      "id": "iconify",
+      "url": "https://iconify.design/",
+      "types": [
+        "svg"
+      ],
+      "license": "verify icon set"
+    },
+    {
+      "id": "pexels",
+      "url": "https://www.pexels.com/api/",
+      "types": [
+        "illustrative stock"
+      ],
+      "license": "verify API and item; never evidence"
+    },
+    {
+      "id": "fonts",
+      "url": "https://fonts.google.com/",
+      "types": [
+        "font"
+      ],
+      "license": "verify OFL per font"
+    }
+  ],
+  "assetRequired": [
+    "id",
+    "source",
+    "license",
+    "commercial_allowed",
+    "attribution",
+    "sha256",
+    "duration_ms",
+    "tags",
+    "cue_offset_ms",
+    "family_safe"
+  ]
+}
