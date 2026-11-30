@@ -50,19 +50,28 @@
   ],
   "outro": [
     {
+      "id": "question_comment_follow",
+      "cta": "ask a concrete relevant question, invite its answer in comments, add one short channel-relevant follow invitation",
+      "sfx": "optional soft chime",
+      "guide": "docs/CONTENT_ENRICHMENT.md"
+    },
+    {
       "id": "comment",
       "cta": "ask a specific relevant question",
-      "sfx": "chime"
+      "sfx": "chime",
+      "usage": "optional wording fragment; final CTA still satisfies question + comment + follow unless user explicitly waives"
     },
     {
       "id": "save",
       "cta": "save useful recipe/tip",
-      "sfx": "chime"
+      "sfx": "chime",
+      "usage": "optional wording fragment; final CTA still satisfies question + comment + follow unless user explicitly waives"
     },
     {
       "id": "follow",
       "cta": "follow for relevant next content",
-      "sfx": "soft_pop"
+      "sfx": "soft_pop",
+      "usage": "optional wording fragment; final CTA still satisfies question + comment + follow unless user explicitly waives"
     }
   ],
   "flash": {
@@ -83,5 +92,22 @@
     "guide": "docs/VISUAL_OPTIONS.md",
     "catalogIsExhaustive": false,
     "rule": "choose from observed footage and story; no random rotation or required zoom/split; dynamic colors"
+  },
+  "scriptPolicy": {
+    "guide": "docs/CONTENT_ENRICHMENT.md",
+    "warmExclamationRequired": true,
+    "exclamationMeaning": "at least one natural sourced exclamation or NEW VO audience-address/attention cue per agent-written script; never invent emotion or experience",
+    "visualEnrichment": "proactively source or create relevant licensed cutaways and illustrations for important spoken ideas; distinguish illustration from evidence",
+    "cta": {
+      "requiredByDefault": true,
+      "question": "specific to this video's real payoff/context",
+      "commentInvitation": true,
+      "followInvitation": true,
+      "primaryAction": "answer the question in comments",
+      "secondaryAction": "short relevant follow invitation",
+      "avoid": "stacking like/share/save/comment/follow, vague engagement bait or unsupported promises",
+      "timing": "outro normally 2-4 seconds; allow 4-7 seconds for the closing cluster or split across final body beat and outro at natural pace",
+      "waiver": "only on explicit user instruction"
+    }
   }
 }
