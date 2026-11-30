@@ -8,37 +8,44 @@
     {
       "id": "curiosity",
       "intent": "question answered by footage",
-      "visual": "hook_question",
+      "visual": "full-frame sourced moment, detail reveal, annotation or graphic question; hook_question optional",
       "caption": "question",
       "sfx": "soft_hit"
     },
     {
       "id": "contrast",
       "intent": "two real contrasting actions",
-      "visual": "hook_snap or actual hook_split",
+      "visual": "sequential_compare, action/match cut, detail_pip or optional hook_split when simultaneous viewing helps",
       "caption": "contrast",
       "sfx": "soft_hit"
     },
     {
       "id": "reveal",
       "intent": "actual result first",
-      "visual": "hook_snap",
+      "visual": "hero_action, detail_sequence, real occlusion reveal or purposeful punch-in",
       "caption": "benefit/result",
       "sfx": "whoosh + soft_hit if needed"
     },
     {
       "id": "howto",
       "intent": "concrete tutorial",
-      "visual": "hook_snap",
+      "visual": "hero_action, detail_sequence, B-roll audio bridge or sourced graphic_explainer",
       "caption": "question/utility",
       "sfx": "tick or soft_hit"
     },
     {
       "id": "review",
       "intent": "actual demo",
-      "visual": "hook_question",
+      "visual": "actual demonstration, detail insert, original quote or temporary PIP",
       "caption": "problem/question",
       "sfx": "soft_hit"
+    },
+    {
+      "id": "moment",
+      "intent": "a real action, expression or natural sound carries curiosity",
+      "visual": "hero_action or reaction_hold; no compulsory zoom or split",
+      "caption": "only meaningful synced words",
+      "sfx": "optional event-matched accent; preserve real sound"
     }
   ],
   "outro": [
@@ -69,5 +76,12 @@
     "model": "eleven_v4",
     "language": "vi",
     "relativeIntroGainDb": 1
+  },
+  "selectionPolicy": {
+    "splitScreenRequired": false,
+    "defaultVisual": null,
+    "guide": "docs/VISUAL_OPTIONS.md",
+    "catalogIsExhaustive": false,
+    "rule": "choose from observed footage and story; no random rotation or required zoom/split; dynamic colors"
   }
 }
