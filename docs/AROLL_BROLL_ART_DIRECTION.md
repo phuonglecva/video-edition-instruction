@@ -11,6 +11,9 @@
 - Mỗi plan phải đánh giá cả ba loại và chủ động áp dụng khi có ích. Không ép tỷ lệ hay số lượng cố định; không kéo dài hoặc thêm cảnh chỉ để đủ kỹ thuật. Với video nói trước camera, chủ động tìm B-roll/insert và graphic beats để làm rõ các ý quan trọng.
 - Nếu thiếu footage minh họa: tìm source user đã cấp, dùng insert/crop có giới hạn, diagram/icon hoặc asset được cấp phép; hình tạo/stock phải nhận diện là minh họa. Không dựng sản phẩm khác thành bằng chứng của sản phẩm đang review.
 
+## 1A. Agent chủ động bổ sung cảnh trám
+Theo [Content enrichment](CONTENT_ENRICHMENT.md), từ từng ý thoại quan trọng phải chủ động xác định cảnh trám/minh họa cần có, tìm source hoặc tạo/tìm asset phù hợp quyền rồi đưa vào timeline. Ưu tiên cảnh thật đúng sản phẩm/hành động; sau đó cân nhắc insert/still, icon, diagram, graphic hoặc stock/generated có nhận diện minh họa khi cần. Không chỉ nêu gợi ý trong plan rồi để A-roll + caption suốt video. Có thể giữ A-roll khi lời/ánh mắt/tiếng thật là nội dung đáng xem; ghi lý do. Không quota hoặc minh họa mọi danh từ, không giả chứng cứ/chronology.
+
 ## 2. Cách chọn theo lời và mục đích
 | Ý cần truyền đạt | Hình ưu tiên | Xử lý |
 | --- | --- | --- |
