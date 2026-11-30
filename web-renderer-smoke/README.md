@@ -20,3 +20,13 @@ Trước khi chạy `npm ci`, kiểm tra `node_modules` thuộc chính thư mụ
 Với browser, Web Renderer yêu cầu browser có WebCodecs và truy cập cùng origin server. Ưu tiên dùng server và browser trong cùng môi trường, kiểm tra khả năng bằng `canRenderMediaOnWeb`; cloud browser và executor có thể ở hai network namespace khác nhau. Chỉ chấp nhận PASS khi render ra MP4 thực tế có video, audio và caption.
 
 Sau lần thử 2026-11-30, `npm ci` trên symlink xóa nội dung node_modules workspace khác trước khi thất bại ENOTCACHED. Vì vậy thêm `scripts/check-install.cjs` và chạy trước `npm ci`; package trong workspace bị ảnh hưởng cần được cài lại khi registry hoặc cache đầy đủ.
+
+## Component hình và chữ
+
+- `ProComposition.jsx` nhận timeline beat, voice/SFX và caption, sử dụng `@remotion/media` và không gọi FFmpeg trực tiếp.
+- `KaraokeCaption` chia cụm theo giới hạn từ, thời gian nghỉ và dấu câu; chỉ highlight trong khoảng thời gian thực của từ, fade theo cụm.
+- `SplitScreen` chia hai clip thật theo dọc hoặc ngang, có thể cắt vào nguồn khác nhau.
+- `MaskReveal` tạo geometric wipe, phù hợp reveal theo hướng hành động. Không phải segmentation hay roto chủ thể.
+- `KeyframedCallout` nội suy các vị trí do editor cung cấp. Không phải tự động tracking hoặc phát hiện đối tượng.
+- Test smoke chỉ minh họa cue và word timing giả định, không dùng làm subtitle cho footage thật. Audio thật phải có word alignment tương ứng.
+- `timing.mjs` đã được thử bằng Node với ca ngắt cụm, nội suy keyframe và input sai. Các component JSX và MP4 Web Renderer chưa được render thử trong môi trường hiện tại. Không khẳng định đã có auto tracking, roto, speed ramp hay caption hoàn thiện trước khi tự triển khai, kiểm chứng.
