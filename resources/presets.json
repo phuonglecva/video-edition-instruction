@@ -110,5 +110,32 @@
       4,
       8
     ]
+  },
+  "paletteUsage": "legacy_examples_only; never automatic defaults; resolve colors from each video's footage and scene analysis",
+  "colorPolicy": {
+    "mode": "dynamic_per_video_and_scene",
+    "defaultPalette": null,
+    "referencePaletteIsMandatory": false,
+    "analysisInputs": [
+      "story_concept_and_mood",
+      "subject_and_product_colors",
+      "lighting_and_white_balance",
+      "local_background_luminance_hue_saturation_detail",
+      "background_changes_during_shot"
+    ],
+    "resolvedRoles": [
+      "headline",
+      "caption_base",
+      "caption_active",
+      "annotation",
+      "cta",
+      "graphic_background",
+      "decoration"
+    ],
+    "requireSceneRationale": true,
+    "stability": "stable within phrase/shot; deliberate transitions at scene/beat boundaries; no per-frame or per-word random recoloring",
+    "preserveSourceColors": true,
+    "readability": "evaluate base and active text against actual local composited background during design; no post-render QA added",
+    "persistence": "resolved colors belong to this job, never promoted to global defaults automatically"
   }
 }
