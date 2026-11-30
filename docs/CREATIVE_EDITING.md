@@ -10,6 +10,9 @@ Cập nhật 2026-11-30 theo brief user: ưu tiên sáng tạo, giảm cảm gi�
 - Nhịp có tăng/giảm: đoạn dồn thông tin → khoảng thở → payoff. Không ép cut/giây, số zoom, số sound hay tỷ lệ B-roll. Giữ chỗ cho tiếng thật và phản ứng có giá trị.
 - B-roll phải chứng minh hoặc làm rõ câu; cắt theo tay/ánh mắt/hành động khi có nguồn. Crop cùng shot chỉ là insert, không giả thành cảnh mới. Không có shot phù hợp thì dùng graphic giải thích trung thực hoặc giữ A-roll.
 
+## 1A. Cảnh trám và giọng kể gần gũi
+Áp dụng [Content enrichment](CONTENT_ENRICHMENT.md): chủ động map ý thoại sang cảnh trám/minh họa, tìm hoặc tạo asset hợp lệ và ghép thật; ưu tiên source thật, phân biệt rõ stock/generated/graphic với bằng chứng. Không chỉ che jump cut: mỗi cảnh bổ sung phải giải thích hoặc thêm bối cảnh. Kịch bản agent viết có cảm thán/lời gọi tự nhiên phù hợp và CTA câu hỏi cụ thể + bình luận + follow. Giữ trải nghiệm/cảm xúc thật; NEW VO không tự thêm đánh giá hoặc claim. Không nhồi mọi CTA hoặc thêm cảnh minh họa không liên quan.
+
 ## 2. Font: art direction thay cho preset
 - Viết lời, xác định từ cần nhớ và bố cục trước khi chọn treatment. Chọn một họ font có dấu Việt, cân nhắc họ thứ hai chỉ khi có vai trò rõ; baseline kênh vẫn Be Vietnam Pro/Nunito Sans khi phù hợp.
 - Sự khác biệt đến từ weight, spacing, line break, scale, alignment và khoảng trống. Không dùng ExtraBold cho mọi chữ. Caption có thể 600–700, headline tương phản theo ý; cỡ chữ chỉ là điểm bắt đầu, phải đặt vào footage thật.
