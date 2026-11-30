@@ -16,7 +16,7 @@
     {
       "id": "hook_split",
       "type": "split screen",
-      "params": "two real matched actions; 0–2s",
+      "params": "optional only: two verified states worth simultaneous viewing; each panel readable on phone; no default use",
       "sfx": "soft impact"
     },
     {
@@ -90,6 +90,97 @@
       "type": "caption",
       "params": "aligned word-level + animated CTA pill",
       "sfx": "chime"
+    },
+    {
+      "id": "hero_action",
+      "type": "full-frame cold open",
+      "params": "actual strong action/result at frame 0; motion only if useful",
+      "requires": "source action has a complete meaningful moment",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "detail_sequence",
+      "type": "detail-to-context sequence",
+      "params": "real closeup or limited insert crop followed by context",
+      "requires": "source resolution supports crop; do not claim new angle",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "action_cut",
+      "type": "action-based cut",
+      "params": "cut on real movement/direction; retain continuity",
+      "requires": "two related real shot segments",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "broll_audio_bridge",
+      "type": "B-roll with J/L cut",
+      "params": "continue the verified sentence across relevant real visual evidence",
+      "requires": "usable original dialogue and relevant B-roll/insert",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "sequential_compare",
+      "type": "A-to-B comparison",
+      "params": "full-sized sequential states with honest labels; match anchor where useful",
+      "requires": "two verified states; do not imply false before/after",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "detail_pip",
+      "type": "picture in picture",
+      "params": "temporary detail inset with entrance/hold/exit",
+      "requires": "secondary visual helps while main subject stays readable",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "short_replay",
+      "type": "labelled replay",
+      "params": "revisit a real brief action with a clear replay cue",
+      "requires": "replay clarifies; not a false repeated event",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "focus_treatment",
+      "type": "local focus treatment",
+      "params": "reframe or restrained local background de-emphasis",
+      "requires": "must preserve relevant evidence and truthful product appearance",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "occlusion_reveal",
+      "type": "real occlusion or subject-mask reveal",
+      "params": "reveal follows actual object; segmentation/keyframes for subject isolation",
+      "requires": "observed contour and occlusion; geometric wipe is not roto",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "graphic_explainer",
+      "type": "full-screen explainer",
+      "params": "one sourced relation/question/process with purposeful motion",
+      "requires": "verified facts and licensed/original illustration",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "editorial_card",
+      "type": "editorial still/cutout sequence",
+      "params": "animate real source cards with restrained depth",
+      "requires": "label stills honestly; no fake new angle or product geometry",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "sound_led_montage",
+      "type": "action montage with audio cues",
+      "params": "cut real progressive actions to actual selected audio cues",
+      "requires": "several relevant source moments; no fabricated chronology",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "reaction_hold",
+      "type": "clean reaction or natural-sound hold",
+      "params": "allow expression/action/real sound to carry payoff",
+      "requires": "respectful context; no invented emotion",
+      "sfx": "optional, motivated by the event; voice and real sound stay clear"
     }
   ],
   "mix": {
@@ -137,5 +228,17 @@
     "preserveSourceColors": true,
     "readability": "evaluate base and active text against actual local composited background during design; no post-render QA added",
     "persistence": "resolved colors belong to this job, never promoted to global defaults automatically"
+  },
+  "visualSelection": {
+    "mode": "footage_and_story_led",
+    "splitScreenRequired": false,
+    "defaultHookLayout": null,
+    "defaultPayoffLayout": null,
+    "optionsGuide": "docs/VISUAL_OPTIONS.md",
+    "requireBeatRationale": true,
+    "avoid": "automatic split-screen; random rotation; technique quotas; repetitive zoom/crop",
+    "candidateSelection": "consider feasible alternatives internally, choose the one that serves the story and phone readability",
+    "sourceTruth": "no invented angles, simultaneity, chronology, claims or reactions",
+    "implementationStatus": "catalog only; implement and verify capability during production"
   }
 }
