@@ -1,16 +1,16 @@
 # Hướng dẫn dựng TikTok @thunganday1
 
-Trước mỗi video, đọc README mới nhất trên nhánh mặc định và mở **Family Motion V5 — Bright Action Playbook** trên Canva: https://www.canva.com/d/whofJbatnVr0olK (design ID DAHcNZKJ4X4). Đọc đúng trang liên quan footage. Khi tiếp tục job cũ, kiểm tra thay đổi của cả GitHub và Canva. GitHub quản lý source, transcript, script, voice, edit, render, QA; Canva quản lý audience, concept, hook/payoff/CTA, visual identity, caption, motion, VFX/SFX và release gate. Không đọc được nguồn nào thì báo rõ và dừng trước khi chốt plan/render.
+Trước mỗi video, đọc README mới nhất trên nhánh mặc định và mở **Family Motion V5 — Bright Action Playbook** trên Canva: https://www.canva.com/d/whofJbatnVr0olK (design ID DAHcNZKJ4X4). Đọc đúng trang liên quan footage. Khi tiếp tục job cũ, kiểm tra thay đổi của cả GitHub và Canva. GitHub quản lý source, transcript, script, voice, edit, render, bàn giao; Canva quản lý audience, concept, hook/payoff/CTA, visual identity, caption, motion, VFX/SFX. Không đọc được nguồn nào thì báo rõ và dừng trước khi chốt plan/render.
 
 ## 0. Codex / ChatGPT cloud-first (runtime V6, tương thích visual V5)
-Không yêu cầu PC/RTX/GPU cá nhân, không dùng CapCut. Agent phải preflight quyền đọc source, sandbox, CPU/RAM/disk, FFmpeg/FFprobe, Node/npm, Python, Chromium, network và API. Không mặc định có GPU, persistent cache, internet, shell hoặc connector. Nếu thiếu file thật, không giả render. Đọc [AGENTS.md](AGENTS.md), [cloud runbook](docs/CLOUD_RUNBOOK.md), [media registry](resources/providers.json), [preset catalog](resources/presets.json), [QA](docs/QA.md). Các file này là runtime V6; Canva Family Motion V5 vẫn là visual baseline cho tới khi bản nháp V6 được duyệt và lưu. Không coi bản nháp Canva là nguồn đã xuất bản.
-Ưu tiên CPU và công cụ sẵn có, tải dependency chỉ khi được phép; dùng API/connector đã cấp quyền, kiểm quyền và chi phí; không đưa footage trẻ ra ngoài nếu chưa có quyền phù hợp. Full delivery trong phiên làm việc hiện tại, không hứa chạy nền. Chạy smoke test Remotion trước khi dựng toàn video; dùng [renderer starter](engine/README.md) và [QA probe](scripts/qa_probe.py) làm nền, không coi starter là full engine. Lưu artifact trong workspace và giao link thật nếu môi trường hỗ trợ.
+Không yêu cầu PC/RTX/GPU cá nhân, không dùng CapCut. Agent phải preflight quyền đọc source, sandbox, CPU/RAM/disk, FFmpeg/FFprobe, Node/npm, Python, Chromium, network và API. Không mặc định có GPU, persistent cache, internet, shell hoặc connector. Nếu thiếu file thật, không giả render. Đọc [AGENTS.md](AGENTS.md), [cloud runbook](docs/CLOUD_RUNBOOK.md), [media registry](resources/providers.json), [preset catalog](resources/presets.json). **Runtime V6.1 — NO QA mặc định:** bỏ hoàn toàn bước QA riêng, review toàn video, chấm điểm, QA report, preview bắt buộc và vòng tự sửa/render lại vì QA. Quy định này ghi đè mọi yêu cầu QA cũ trên Canva V5/V6 và tài liệu lịch sử. Chỉ chạy QA khi user yêu cầu rõ. Các file này là runtime V6.1; Canva Family Motion V5 vẫn là visual baseline cho tới khi bản nháp V6 được duyệt và lưu. Không coi bản nháp Canva là nguồn đã xuất bản.
+Ưu tiên CPU và công cụ sẵn có, tải dependency chỉ khi được phép; dùng API/connector đã cấp quyền, kiểm quyền và chi phí; không đưa footage trẻ ra ngoài nếu chưa có quyền phù hợp. Full delivery trong phiên làm việc hiện tại, không hứa chạy nền. Chỉ smoke test Remotion nếu renderer chưa từng chạy trong phiên hoặc gặp lỗi; dùng [renderer starter](engine/README.md) làm nền, không coi starter là full engine. Lưu artifact trong workspace và giao link thật nếu môi trường hỗ trợ.
 ## 1. Nhận source và lập plan
 - Tự xem footage theo timestamp, nghe/trích audio và transcribe tiếng Việt bằng công cụ sẵn có; đối chiếu transcript với hình. Không yêu cầu user gửi lại transcript nếu có thể tự lấy.
 - Nếu transcript không lấy được hoặc không đáng tin sau khi đã thử, vẫn hoàn thành plan bằng hành động/hình ảnh có thật và brief đã xác minh. Đánh dấu lời tự viết là NEW VO; không gán thành thoại gốc, không bịa lời, timecode, trải nghiệm, cảm xúc hay sự kiện.
 - Plan phải có timeline theo beat: timecode bản xuất; tên file + in/out nguồn; hình/hành động; mục đích kể chuyện; thoại/ý đã xác minh; KEEP/TRIM/REPAIR/NEW VO; nguồn voice; caption karaoke + từ nhấn; chuyển cảnh; VFX và target; SFX/nhạc + cue; tính khả thi. Phân biệt timecode nguồn và bản xuất.
 - Ưu tiên thoại gốc/tiếng thật ở phần thân. Intro/outro dùng ElevenLabs v4, giọng Mẹ Mít Dứa, ID 5OgQc7THj9iM54NFMnR7, tiếng Việt. VO thân chỉ thêm/thay khi user duyệt và phải nêu rõ câu chữ, lý do, nguồn chứng minh.
-- **Full Delivery khi user nói edit:** đây là lệnh hoàn thiện end-to-end, không phải dựng thử. Làm đủ timeline và mọi hạng mục đã chốt: picture edit, voice, karaoke caption, VFX/masking/tracking, SFX/music, color, mix, render, QA. Không bỏ beat/effect, dừng ở render đầu hay gửi draft thay final; preview chỉ dùng nội bộ để QA/sửa. Gặp lỗi thì debug hoặc thay phương án tương đương. Chỉ giao MP4 final sau khi xem/nghe toàn bộ và pass QA. Nếu blocker không thể khắc phục, nêu rõ blocker và phần thiếu; không gọi draft là hoàn thiện.
+- **Full Delivery khi user nói edit:** thực thi đầy đủ picture edit, voice, karaoke caption, VFX/masking/tracking, SFX/music, color, mix và render MP4. Render thẳng final; không tạo preview/review/chấm điểm/QA report mặc định. Chỉ sửa khi render lỗi hoặc phát hiện thiếu hạng mục trong lúc thực thi. Báo blocker và phần chưa làm được, không gọi bản thiếu tính năng là hoàn thiện.
 
 ## 2. Source truth và storytelling
 Footage là sự thật gốc. Không bịa hành động, lời thoại, phản ứng, cảm xúc, chronology, công dụng hoặc quan hệ nhân-quả. Bảo vệ riêng tư và phẩm giá trẻ; không biến phản ứng của bé thành trò chế giễu.
@@ -30,14 +30,14 @@ Mỗi beat chỉ chọn kỹ thuật giúp người xem hiểu rõ hơn, chú ý
 - **Caption:** karaoke word-level là mặc định cho thoại/VO; kinetic emphasis/word highlight cho từ khóa; callout/lower-third chỉ cho thông tin phụ cần thiết.
 - **SFX:** chọn theo event map ở mục 4 (core editor / UI / emotion / meme); timing khớp frame, gắn với visual cụ thể, tối đa 1 sound chính + 1 lớp phụ. Không chồng hit hoặc dùng meme ngẫu nhiên.
 - **Color:** color correction (white balance/exposure/shot match) trước color grading; ưu tiên sáng, tự nhiên, da và màu sản phẩm trung thực.
-Không ép mọi kỹ thuật vào mọi cảnh. Baseline mỗi video: một hook treatment; rà action beat để chọn accent; thêm payoff accent nếu footage hỗ trợ. Không bỏ effect đã duyệt trong plan chỉ vì khó: nếu không khả thi, thay bằng cách đơn giản tương đương và ghi rõ trong QA.
+Không ép mọi kỹ thuật vào mọi cảnh. Baseline mỗi video: một hook treatment; rà action beat để chọn accent; thêm payoff accent nếu footage hỗ trợ. Không bỏ effect đã duyệt trong plan chỉ vì khó: nếu không khả thi, thay bằng cách đơn giản tương đương và ghi rõ khi bàn giao.
 
 ## 4. Voice và sound design
 
 Mix hierarchy: **Voice → Reality → SFX → Music**. Giữ thoại gốc và tiếng hiện trường có giá trị; không che tiếng mẹ, bé hoặc âm thanh chứng minh hành động.
 - Music duck 6–10 dB khi có thoại; thấp hơn voice 12–18 dB.
 - SFX accent có thể nổi 4–8 dB trên music bed tại cue, nhưng không lấn voice. Chọn sound, timing, layering và xử lý SFX chìm theo [SFX Guide](SFX_GUIDE.md).
-- Mix target −16 đến −14 LUFS-I; true peak ≤ −1 dBTP. Nghe lại bằng loa điện thoại và headphone.
+- Mix target −16 đến −14 LUFS-I; true peak ≤ −1 dBTP. Áp dụng thông số trong lúc mix, không nghe lại toàn bộ sau render mặc định.
 ElevenLabs v4: voice Mẹ Mít Dứa, ID 5OgQc7THj9iM54NFMnR7, tiếng Việt. Kiểm phát âm/ngữ điệu; nếu không truy cập đúng voice hoặc sai ngôn ngữ, báo rõ, không tự thay giọng.
 
 ## 5. Remotion, caption và màu
@@ -47,12 +47,5 @@ Dùng Be Vietnam Pro ExtraBold cho headline, Nunito Sans SemiBold cho body; ki�
 **Color correction trước grading:** cân white balance/tint; chỉnh exposure, highlights/shadows; match các shot cùng cảnh; sau đó grade bright, airy, warm-neutral, pastel. Da tự nhiên, thức ăn/sản phẩm đúng màu, whites sạch, contrast mềm. Gradient/vignette chỉ hỗ trợ nền/overlay, không làm tối footage. Palette Canva V5: cream/off-white, peach/coral, mint, sky blue; chữ navy đậm.
 Mask/roto: kiểm edge, feather khoảng 8–16px ở comp 1080×1920, halo, occlusion và flicker. Tracking: kiểm đầu/giữa/cuối shot, sửa drift bằng keyframe/smoothing; không để callout trôi hoặc che mặt/tay/sản phẩm. Speed ramp chỉ dùng khi footage/FPS cho phép, không méo hành động.
 
-## 6. Render, QA và bàn giao
-Render MP4 thật từ Remotion; FFmpeg hỗ trợ mix/encode. Xem và nghe toàn bộ video sau render. QA bắt buộc:
-- Story/nguồn: hook có payoff; chronology đúng; mọi claim, lời và overlay có căn cứ.
-- Picture: effect đã duyệt xuất hiện trong final; mask edge sạch; tracking không drift; speed ramp tự nhiên; không che hành động.
-- Caption: karaoke highlight đúng từ và đúng timing sau mix; chính tả chuẩn, đọc kịp, không che nội dung.
-- Color: WB/exposure cân bằng, shot match, sáng tự nhiên; da và sản phẩm trung thực.
-- Audio: voice rõ; tiếng thật có giá trị được giữ; SFX nổi nhưng không lấn; không clipping, true peak ≤ −1 dBTP.
-- Safety: bảo vệ privacy và phẩm giá trẻ. Lỗi nghiêm trọng hoặc claim không nguồn phải HOLD và sửa, không dùng điểm số để bỏ qua.
-Handoff gồm source map + script decisions + Remotion project + final MP4 + QA note. Preview chỉ để QA/sửa; bàn giao final sau khi pass. Chưa duyệt thì chưa phát hành. Tên file YYMMDD_slug_v01; giữ source nguyên bản. Repo lưu instruction, code/preset, manifest và tài nguyên được cấp phép; không commit footage/audio riêng tư, voice clone, API keys hoặc media chưa rõ quyền.
+## 6. Render trực tiếp và bàn giao (NO QA)
+Render MP4 thật từ Remotion; FFmpeg hỗ trợ mix/encode. Không có bước QA sau render, không xem/nghe lại toàn video, không chạy model review, không chấm điểm, không auto-repair loop, không tạo qa.json/QA report. Kiểm tra kỹ thuật tối thiểu bằng exit code, file tồn tại và dung lượng >0; nếu có FFprobe thì đọc nhanh metadata một lần (video/audio stream, duration). Không dùng token để phân tích lại output. Nếu lệnh render lỗi, sửa lỗi kỹ thuật và chạy lại; không tự dựng thêm phiên bản vì QA. Giữ source truth, license, privacy, caption, voice và các chuẩn thiết kế ngay trong lúc dựng; không bỏ effect đã chốt. Bàn giao MP4 và ghi ngắn các giới hạn thực tế nếu có. Không tuyên bố đã QA. QA chỉ chạy khi user yêu cầu rõ. Tên file YYMMDD_slug_v01; không tự phát hành. Repo không lưu footage riêng tư, voice clone, API keys hoặc media chưa rõ quyền.

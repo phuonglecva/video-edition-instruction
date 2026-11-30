@@ -1,9 +1,9 @@
 # SFX Guide — @thunganday1
 
-Dùng cùng README và Canva **Family Motion V5**, nhất là trang 7 (hook), 9–10 (VFX/motion), 11–13 (voice, sound, pipeline, QA).
+Dùng cùng README và Canva **Family Motion V5**, nhất là trang 7 (hook), 9–10 (VFX/motion), 11–12 (voice, sound, pipeline).
 
 ## Nguyên tắc
-SFX phải làm rõ một hành động, nhấn một ý, tạo cảm xúc hoặc chốt punchline. Chọn đúng sound editor-style, ngắn, rõ transient, có thân âm và tail gọn. Nghe thử trong bản mix; không dùng sound generic yếu chỉ để lấp chỗ trống. Nếu SFX chìm, kiểm tra asset, timing và nhạc nền trước khi tăng gain.
+SFX phải làm rõ một hành động, nhấn một ý, tạo cảm xúc hoặc chốt punchline. Chọn đúng sound editor-style, ngắn, rõ transient, có thân âm và tail gọn. Chọn trong lúc mix; không dùng sound generic yếu chỉ để lấp chỗ trống. Nếu SFX chìm, kiểm tra asset, timing và nhạc nền trước khi tăng gain.
 
 ## Sound palette
 - **Core editorial — ưu tiên:** Whoosh/Swoosh, Pop/Editing Pop/Bubble Pop, Riser, Impact/Cinematic Hit/Bass Drop, Sparkle/Chime, Page Turn, Tape Rip, Pen Writing, Camera Shutter.
@@ -41,7 +41,7 @@ SFX phải làm rõ một hành động, nhấn một ý, tạo cảm xúc hoặ
 - Accent SFX có thể nổi 4–8 dB trên music bed tại cue, nhưng không được lấn thoại hoặc tiếng thật quan trọng. Có thể tạo micro-pause hoặc hạ nhạc cục bộ trước hit.
 - Mix target −16 đến −14 LUFS-I; true peak ≤ −1 dBTP.
 - Nếu SFX vẫn chìm: (1) thay bằng sample/editor sound đúng loại, (2) căn lại cue vào đúng frame, (3) bỏ lớp nhạc/foley đang che hoặc duck nhạc cục bộ, (4) EQ/gain riêng vừa đủ. Không tăng volume toàn bộ SFX và không làm master clipping.
-- Nghe lại trên loa điện thoại và headphone. SFX phải rõ nhưng không chói, không gây giật mình và không làm mất tiếng mẹ/bé.
+- SFX phải rõ nhưng không chói, không gây giật mình và không làm mất tiếng mẹ/bé.
 
 ## Tạo sound bằng ElevenLabs
 Dùng **Sound Effects v3**. Tạo từng one-shot riêng; prompt mô tả sound type, chất âm, attack/tail, độ dài và yêu cầu dry/isolated/no music/no voice. Tạo vài biến thể, nghe và chọn bản sạch, punchy, đúng ngữ cảnh. Dùng riser/ambience dài hơn khi cần; đừng generate một prompt dài chứa nhiều hiệu ứng rồi dùng nguyên khối.
@@ -53,10 +53,10 @@ Prompt mẫu:
 - Sparkle: `Tiny bright glassy sparkle chime, delicate high end, short clean decay, no music.`
 - Comedy: `Short soft comedic trombone boo-womp, clean isolated one-shot, no background music.`
 
-## Bản quyền và QA
+## Bản quyền và tiêu chuẩn khi dựng
 Chỉ dùng SFX có license rõ ràng hoặc âm thanh tự tạo; không rip meme/audio từ video người khác. Sound viral không đồng nghĩa được miễn bản quyền. Với nội dung quảng bá/TikTok Shop, ưu tiên nhạc TikTok Commercial Music Library hoặc nguồn có quyền thương mại; kiểm tra license SFX riêng.
 
-Trước khi giao: cue đúng frame; sound đúng loại; không lặp vô cớ; visual đi cùng; SFX nghe rõ trên điện thoại; voice/reality vẫn rõ; không clipping; không có meme gây tổn thương/phơi bày trẻ; nguồn/license đã rõ.
+Trong lúc dựng: cue đúng frame; sound đúng loại; không lặp vô cớ; visual đi cùng; SFX nổi trên nhạc; voice/reality vẫn rõ; không clipping; không có meme gây tổn thương/phơi bày trẻ; nguồn/license đã rõ.
 
 ## Tài liệu tham khảo
 - [ElevenLabs — Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)
@@ -66,4 +66,6 @@ Trước khi giao: cue đúng frame; sound đúng loại; không lặp vô cớ;
 - [TikTok — Commercial Music Library](https://ads.tiktok.com/resources/help/article/commercial-music-library?lang=en)
 
 ## Cloud runtime V6
-Use resources/providers.json and original scripts/generate_sfx.py fallback when network/API blocked. Search/cache only with verified item and API rights, record cue offset and actual asset metadata. No private footage or voice files committed; never silently replace required voice. Procedural SFX must be auditioned; do not claim a professional asset library has been downloaded.
+Use resources/providers.json and original scripts/generate_sfx.py fallback when network/API blocked. Search/cache only with verified item and API rights, record cue offset and actual asset metadata. No private footage or voice files committed; never silently replace required voice. Use known procedural SFX or audition only when selecting new assets; do not claim a professional asset library has been downloaded.
+
+V6.1: không có bước nghe lại toàn bộ hoặc QA âm thanh sau render mặc định; giữ các tiêu chuẩn mix ngay trong lúc dựng.
