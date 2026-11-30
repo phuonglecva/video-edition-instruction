@@ -32,23 +32,15 @@ Animation 0,6–2 giây có thể dùng làm accent ngắn; ý phức tạp ph�
 7. Karaoke dựa trên mốc từ của audio cuối; đổi màu/wipe cho từ đang nói, chuyển động ở cấp cụm. Entrance ngắn, hold đọc được, exit gọn; tránh mọi từ đều bounce, xoay hoặc nhấp nháy.
 8. Đặt chữ theo vùng trống của shot, tránh mặt/tay/đối tượng cần xem; chừa vùng giao diện TikTok và caption bài đăng. Không chỉ căn theo template nếu mặt hoặc tay đi vào vùng đó.
 
-## 4. Chọn màu theo vai trò và footage
-Palette dưới đây là gợi ý triển khai từ họ màu Canva V5, không phải mã màu được trích từ Canva:
-| Vai trò | Gợi ý | Dùng khi |
-| --- | --- | --- |
-| Nền nhẹ | Cream #FFF6EC | Full-screen graphic, vùng nghỉ, card so sánh |
-| Chữ chính | Navy #243D52 | Trên nền cream hoặc pastel sáng |
-| Nhấn chính | Coral #E7756A | Từ khóa, nét chỉ, CTA; diện tích nhỏ |
-| Nhấn phụ | Mint #CFE9DD | Phân nhóm, bước hoặc trạng thái thứ hai |
-| Nhấn phụ khác | Sky #D6EAF7 | So sánh, concept sáng và sạch |
-| Chữ trên footage tối | Off-white #FFFDF8 | Thêm stroke/shadow vừa đủ để tách nền |
+## 4. Dynamic colors theo video và cảnh
+Không có palette mặc định bắt buộc. Các ví dụ/màu Canva V5 là tài liệu tham khảo; brief dynamic colors mới nhất được ưu tiên.
 
-- Lấy màu sản phẩm/không gian thật làm đầu vào, rồi chọn một accent hòa hợp hoặc tương phản với nó. Không đổi màu sản phẩm để khớp palette. Với bộ đồ xanh, cream/navy tạo nền rõ; coral chỉ điểm nhấn, không phủ lên vải hoặc da.
-- Mỗi scene thường một màu chữ chính, một accent và một nền; tránh cả palette xuất hiện cùng lúc. Graphic có thể phân bổ gần 70% nền, 20% màu hỗ trợ, 10% accent như điểm khởi đầu, không ép lên footage.
-- Headline/caption cần tương phản rõ trên vùng ảnh thực. Hướng tới tỷ lệ 4,5:1 cho chữ thông thường và 3:1 cho chữ lớn; nếu chưa tính, không tuyên bố đã đạt. Ưu tiên đổi vị trí, màu chữ hoặc shadow/stroke mảnh trước khi thêm nền.
-- Highlight karaoke phải rõ cả khi người xem khó phân biệt màu: bổ sung weight/underline nhẹ nếu cần. Không dùng màu như tín hiệu duy nhất cho hai trạng thái.
-- Nền sáng dùng chữ navy; footage tối dùng off-white. Tránh chữ pastel nhạt trên nền cream và coral sáng cho đoạn văn dài. Không đóng hộp trắng đục mọi cụm caption.
-- Màu chuyển từ A-roll sang graphic phải liên tục; mỗi loại nội dung được điều chỉnh sắc độ nhưng vẫn giữ nhận diện. Không thêm gradient tối lên toàn footage chỉ để đọc được caption.
+- Phân tích concept, mood, màu chủ thể/sản phẩm, nền và ánh sáng; xét độ sáng, saturation, chi tiết và biến động ở vị trí chữ dự kiến.
+- Tự chọn quan hệ màu phù hợp, phân vai headline/caption thường/active, annotation, CTA, graphic và trang trí; không cố định họ màu, cặp nóng–lạnh hoặc mã HEX.
+- Thiết lập palette của video và biến thể theo cảnh/beat. Duy trì logic vai trò/hierarchy giữa A-roll, B-roll và graphic; không buộc cùng mã khi nền khác nhau.
+- Kiểm độ đọc của cả trạng thái thường và active trên vùng nền thực trong lúc dựng; thêm underline/weight nếu cần. Xử lý vị trí, sắc độ và backing cục bộ theo shot, không dùng hộp/opacity cố định.
+- Giữ ổn định trong câu/shot hoặc chuyển mượt tại ranh giới có lý do; dynamic không nghĩa là đổi màu từng frame/từ. Không chỉnh màu da, thức ăn hoặc sản phẩm để khớp đồ họa.
+- Ghi màu đã chọn và lý do theo footage vào visual map/timeline. Token là kết quả của video hiện tại, không trở thành preset cho video sau. Theo [Caption Style Guide](CAPTION_STYLE.md#dynamic-colors-cho-caption-annotation-và-graphic).
 
 ## 5. Chọn texture theo câu chuyện
 Texture là vật liệu thị giác có chủ đích, không phải lớp noise mặc định.
@@ -75,5 +67,5 @@ Với mỗi beat ghi: output in/out; A-roll/B-roll/full-screen animation; source
 Thực thi các hạng mục đã duyệt ngay trong quá trình dựng. Không thay B-roll bằng nhãn chữ cho xong; không tự thêm claim để lấp animation. Đối chiếu hạng mục trong lúc xây timeline, không phát sinh QA sau render mặc định.
 
 ## 8. Ví dụ giả định cho review bộ đồ xanh
-A-roll giữ nhận xét thật của mẹ → B-roll thật kéo khóa đúng lời → màn so sánh hai ảnh/cảnh cổ mở và cổ cao, cream/navy với accent coral, headline Be Vietnam Pro và nhãn Nunito Sans → quay về A-roll cho nhận xét → CTA trên payoff.
+A-roll giữ nhận xét thật của mẹ → B-roll thật kéo khóa đúng lời → màn so sánh hai ảnh/cảnh cổ mở và cổ cao với palette tự chọn từ phân tích video/nền thực, headline Be Vietnam Pro và nhãn Nunito Sans → quay về A-roll cho nhận xét → CTA trên payoff.
 Các nhận xét về độ ấm, chất liệu, kích cỡ và trải nghiệm chỉ được dùng khi source/brief xác minh; ví dụ này không tự chứng minh claim sản phẩm.
