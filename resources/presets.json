@@ -181,6 +181,30 @@
       "params": "allow expression/action/real sound to carry payoff",
       "requires": "respectful context; no invented emotion",
       "sfx": "optional, motivated by the event; voice and real sound stay clear"
+    },
+    {
+      "id": "keyword_illustration",
+      "type": "contextual icon",
+      "params": "select an identifiable image from a verified spoken idea; consistent stroke and dynamic colors",
+      "sfx": "optional subtle cue"
+    },
+    {
+      "id": "action_doodle",
+      "type": "illustrated action accent",
+      "params": "animate a small stroke or curve along a real observed action; correct anchor/occlusion if attached",
+      "sfx": "optional event-matched accent"
+    },
+    {
+      "id": "mini_icon_sequence",
+      "type": "illustrated sequence",
+      "params": "reveal a few sourced activities/steps in spoken order, with one clear reading focus; no invented events",
+      "sfx": "optional single sequence cue"
+    },
+    {
+      "id": "context_microinteraction",
+      "type": "small illustrative motion",
+      "params": "movement expresses the meaning of the selected icon; entrance-hold-exit; no automatic bounce/spin",
+      "sfx": "optional, preserve speech"
     }
   ],
   "mix": {
@@ -240,5 +264,17 @@
     "candidateSelection": "consider feasible alternatives internally, choose the one that serves the story and phone readability",
     "sourceTruth": "no invented angles, simultaneity, chronology, claims or reactions",
     "implementationStatus": "catalog only; implement and verify capability during production"
+  },
+  "illustrationPolicy": {
+    "mode": "contextual_optional",
+    "guide": "docs/ICON_ILLUSTRATION.md",
+    "style": "select from concept and footage; one coherent family per video",
+    "colors": "dynamic per video and local background; no fixed palette",
+    "density": "adaptive, no quota, one meaningful cluster at a time where possible",
+    "timing": "keyword/action anchored entrance-hold-exit, optional sound",
+    "evidence": "illustrations do not prove real events, emotions, product or health claims",
+    "placement": "negative space; never hide face, hands, product evidence or captions",
+    "assets": "original SVG/React or verified licensed assets; record rights",
+    "tracking": "observed keyframes or valid tracker only; use declared fallback when unreliable"
   }
 }
