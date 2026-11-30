@@ -52,13 +52,13 @@
     {
       "id": "karaoke",
       "type": "caption",
-      "params": "word timestamps; 2–5 words; 2 lines",
+      "params": "word aligned color or wipe; stable phrases; no opaque box; soft fade and optional translucent rounded backdrop for contrast",
       "sfx": "none"
     },
     {
       "id": "keyword_pop",
       "type": "caption",
-      "params": "96→106→100%; 160–220ms wipe",
+      "params": "selected keywords only; eased scale 1→1.05→1, 160–220ms",
       "sfx": "tick"
     },
     {
@@ -82,7 +82,7 @@
     {
       "id": "hook_question",
       "type": "caption",
-      "params": "aligned word-level, question emphasis, active scale 90→115→100%",
+      "params": "word-aligned highlight; stable phrase, eased selected keyword emphasis, no opaque rectangle",
       "sfx": "impact"
     },
     {
